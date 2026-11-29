@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-11-29",
+    "file": "2026-11-29.md",
+    "headline": "Extreme Fear & Accumulation: High Conviction BTC Long Amidst Spot-Driven Rallies",
+    "market_analysis": "Today's market presents a nuanced picture under an overall weak BULL macro regime (3/10). We observe several assets, including BTC, ETH, SOL, and HYPE, in ACCUMULATION phases, signaling potential upside. BTC stands out with high conviction, as its bullish technical phase, strong spot-driven money flow, and favorable negative funding all agree, suggesting real demand in a potentially oversold market. ETH and SOL also show strong agreement between their accumulation phases and spot-driven buying, though their funding rates are neutral rather than actively favorable, leading to slightly lower conviction than BTC. HYPE, while exhibiting a similar accumulation phase and spot demand, faces a significant conflict with its elevated funding rate, indicating long crowding that could act as a drag or even prompt a squeeze. The persistent long-term bearish signal from the EMA 200 across these assets conflicts with the short-term accumulation thesis, warranting vigilance. This divergence between short-term bullish signals and long-term bearish structure, coupled with extreme market fear, suggests that any rallies might be counter-trend or early signs of reversal, but not yet a full-blown bull market.",
+    "sentiment_summary": "The market is gripped by Extreme Fear (Index 11), often a contrarian indicator signaling historical buy zones. This sentiment largely CONFLICTS with the technical accumulation phases observed, suggesting potential for upside given the widespread pessimism. Aggregate funding across tracked coins is uncrowded for most, with only HYPE showing signs of crowded longs. The absence of specific Hyperliquid-relevant headlines means market drivers are broader, allowing the extreme fear to be a dominant, yet potentially positive, backdrop for early entries.",
+    "money_flow_summary": "Money flow across all tracked coins (BTC, ETH, SOL, HYPE) is consistently 'SPOT DRIVEN.' This is a significant finding, indicating that recent price increases are underpinned by genuine spot buying and likely short covering, rather than being fueled purely by new leveraged long positions. For BTC, ETH, and SOL, this real demand, coupled with declining Open Interest, reinforces the bullish interpretation of their accumulation phases. In HYPE's case, while also spot-driven, the high funding rate suggests that despite the fundamental demand, too many leveraged longs are already positioned, creating a potential trap for new entries.",
+    "consensus_summary": "BTC is the sole high-conviction setup today, with all three directional signals (accumulation phase, spot-driven flow, favorable negative funding) aligning for a long bias. ETH and SOL show medium conviction, as their accumulation phase and spot-driven flow agree, but funding is neutral. HYPE presents a conflicted setup, with its bullish phase and money flow undermined by a heavily crowded, elevated funding rate.",
+    "position_actions": [],
+    "new_setups": [
+      {
+        "coin": "BTC",
+        "direction": "LONG",
+        "conviction": "high",
+        "rationale": "BTC exhibits an ACCUMULATION phase, strong spot-driven buying (CVD up, OI flat/down), and highly favorable negative funding. All three signals agree on a long bias, indicating strong conviction despite the overall macro fear. The EMA 200 remains a long-term bearish overhang."
+      },
+      {
+        "coin": "ETH",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "ETH is in an ACCUMULATION phase with robust spot-driven demand, as CVD rises and OI declines. While these two signals align for a long, the funding rate is low and uncrowded, registering as neutral. The EMA 200 suggests long-term bearish sentiment persists."
+      },
+      {
+        "coin": "SOL",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "SOL is also showing an ACCUMULATION phase supported by clear spot buying and declining OI. Similar to ETH, the funding rate is neutral, creating less urgency than BTC. The long-term technical structure remains bearish below the EMA 200."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "HYPE is in an ACCUMULATION phase with strong spot demand. However, the significantly elevated funding rate (11% APR) indicates crowded longs, creating a strong conflict with the otherwise bullish signals. This suggests high risk for new long entries despite the positive price action."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 3,
+    "regime_note": "The macro regime is classified as a weak BULL (score 3/10, confidence 55%). This implies that while a bullish bias is present, significant caution is warranted. Traders should size down positions, focus on high-conviction setups, and be prepared for potential volatility given the low confidence score.",
+    "risks": [
+      "The weak BULL macro regime (3/10 confidence 55%) suggests underlying fragility despite accumulation phases.",
+      "Broad altcoin weakness (34% breadth) indicates potential for sector-specific underperformance for ETH, SOL, and HYPE.",
+      "All tracked coins remain below their EMA 200, signaling persistent long-term bearish structure that could cap rallies.",
+      "HYPE's elevated funding rate (11% APR) indicates long crowding, posing a risk of funding-induced squeezes or reversals for new entries."
+    ],
+    "confidence": "medium",
+    "takeaway": "Focus on high-conviction BTC long setups where multiple signals align, but exercise caution and conservative sizing due to the weak macro bullish regime and persistent long-term bearish technicals.",
+    "oi_snapshot": {
+      "BTC": 2157507381.43948,
+      "ETH": 1045302862.02888,
+      "SOL": 295851007.81568,
+      "HYPE": 1176254284.5547998,
+      "SUI": 15645630.029398
+    }
+  },
+  {
     "date": "2026-11-27",
     "file": "2026-11-27.md",
     "headline": "Conflicted Markup Phases Amidst Extreme Fear and Crowded Longs",
