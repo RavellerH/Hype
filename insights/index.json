@@ -1,5 +1,66 @@
 [
   {
+    "date": "2026-11-30",
+    "file": "2026-11-30.md",
+    "headline": "ETH Bearish High-Conviction Amidst Extreme Fear and Conflicting Signals Elsewhere",
+    "market_analysis": "Today's market presents a fragmented picture, with an underlying MACRO REGIME of 'BULL' (score 3/10, 55% confidence) contrasting sharply with 'Extreme Fear' sentiment. ETH stands out as the sole high-conviction setup, with its DISTRIBUTION phase, LEVERAGED SELL money flow, and elevated long funding (11.0% APR) all aligning for a SHORT bias. This strong agreement across technical, money flow, and funding metrics lends significant weight to the bearish ETH thesis, especially given the broad market's risk-off sentiment.\n\nIn contrast, BTC's MARKDOWN phase and LEVERAGED SELL flow align bearishly, but its highly negative funding (-17.4% APR) presents a conflicting bullish signal, suggesting shorts are heavily paying and vulnerable to a squeeze. Similarly, SOL and HYPE, despite their respective ACCUMULATION and MARKUP technical phases, both exhibit STRONG BEAR or LEVERAGED SELL money flow and elevated long funding, conflicting with their proposed LONG biases. For SOL and HYPE, the bullish technical phases are undermined by real selling pressure and long crowding, reducing conviction significantly. SUI's MARKDOWN phase and bearish funding are somewhat aligned for a SHORT, but its 'NEUTRAL' money flow weakens the overall conviction.",
+    "sentiment_summary": "The Fear & Greed Index at 19 (Extreme Fear) places the market in an opportunistic zone from a contrarian perspective, which somewhat aligns with the low-score 'BULL' macro regime. However, this broad fear contrasts with pockets of crowding observed in funding rates. BTC is notably crowded SHORT, while ETH, SOL, HYPE, and SUI all show elevated funding (longs paying shorts), indicating a degree of long crowding or an expectation of further downside that is being priced in by futures traders. This divergence suggests that while general sentiment is fearful, price action may be more influenced by specific asset positioning and potential squeeze risks rather than a straightforward capitulation play.",
+    "money_flow_summary": "Money flow analysis reveals a pervasive theme of leverage-driven selling or real supply across tracked coins. BTC, ETH, and HYPE are all under 'LEVERAGED SELL' pressure, where declining prices and CVD are accompanied by rising Open Interest, indicating shorts adding to positions and heightening squeeze risk if the trend reverses. SOL is experiencing 'STRONG BEAR' flow, showing real selling pressure with falling price, CVD, and OI, suggesting genuine liquidation of long positions. SUI exhibits 'NEUTRAL' money flow, with mixed signals from CVD and OI, indicating a lack of clear directional conviction from participants.",
+    "consensus_summary": "ETH is the standout high-conviction setup today, with all three directional signals (phase, money flow, funding) aligning for a bearish outcome. BTC, SOL, HYPE, and SUI all present conflicted signals, primarily due to money flow and/or funding contradicting their technical phase or proposed bias, making them lower conviction or indicating a need for smaller sizing and heightened caution.",
+    "position_actions": [],
+    "new_setups": [
+      {
+        "coin": "BTC",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "The MARKDOWN phase and LEVERAGED SELL flow strongly support a SHORT. However, the significantly negative funding rate (-17.4% APR) is a strong counter-signal, indicating crowded shorts and potential for a squeeze, thus lowering overall conviction despite technical and flow alignment."
+      },
+      {
+        "coin": "ETH",
+        "direction": "SHORT",
+        "conviction": "high",
+        "rationale": "All signals align for a SHORT: the DISTRIBUTION phase, LEVERAGED SELL money flow, and elevated funding (longs paying, bearish). This strong consensus across technical, flow, and funding metrics provides a high-conviction bearish setup."
+      },
+      {
+        "coin": "SOL",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "While the ACCUMULATION phase suggests a LONG, this is heavily conflicted by 'STRONG BEAR' money flow (real selling) and elevated long funding. Only one of three signals supports the proposed LONG bias, indicating low conviction."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "The MARKUP phase supports a LONG, but it is strongly conflicted by 'LEVERAGED SELL' money flow (shorts adding with rising OI) and elevated long funding. Only one signal supports the proposed LONG bias, leading to low conviction due to significant counter-signals."
+      },
+      {
+        "coin": "SUI",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "The MARKDOWN phase and elevated long funding both support a SHORT bias. However, the money flow is 'NEUTRAL,' neither confirming nor strongly conflicting, which dampens the overall conviction slightly to medium."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 3,
+    "regime_note": "The macro regime is classified as BULL (score 3/10) with 55% confidence. This indicates a weak and potentially fragile bullish environment. As such, it's prudent to maintain smaller sizing, prioritize high-conviction setups, and be ready to adapt to shifting market conditions.",
+    "risks": [
+      "Squeeze risk on BTC, ETH, and HYPE due to leveraged short positioning with rising Open Interest.",
+      "Counter-trend moves from crowded short positioning on BTC.",
+      "Risk of long squeezes or continued downside pressure due to elevated funding for longs across ETH, SOL, HYPE, and SUI.",
+      "Uncertainty from a low-confidence (55%) and low-score (3/10) 'BULL' macro regime.",
+      "BTC dominance suppressing altcoin performance, impacting potential long setups in SOL and HYPE."
+    ],
+    "confidence": "medium",
+    "takeaway": "Focus on high-conviction, multi-signal aligned setups like ETH short, and approach conflicted setups with caution, appropriate sizing, and strict risk management.",
+    "oi_snapshot": {
+      "BTC": 2261942209.95072,
+      "ETH": 1061677965.5471996,
+      "SOL": 283748041.41247994,
+      "HYPE": 1269374993.390106,
+      "SUI": 15412423.384747999
+    }
+  },
+  {
     "date": "2026-11-29",
     "file": "2026-11-29.md",
     "headline": "Extreme Fear & Accumulation: High Conviction BTC Long Amidst Spot-Driven Rallies",
