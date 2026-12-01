@@ -1,5 +1,59 @@
 [
   {
+    "date": "2026-12-01",
+    "file": "2026-12-01.md",
+    "headline": "BTC Shows Strong Multi-Signal Alignment for Longs Amidst Extreme Fear; Altcoins Face Funding Headwinds and Mixed Flows",
+    "market_analysis": "BTC presents a high-conviction long setup, with its MARKUP technical phase strongly supported by a Bull Divergence money flow (hidden accumulation despite a price dip) and favorable negative funding rates. All three critical signals agree, reinforcing the bullish bias. In contrast, ETH and SUI, while also showing bullish ACCUMULATION phases and Bull Divergence money flow, are undercut by elevated positive funding rates, indicating crowded long positions and introducing a clear conflict. This signal divergence reduces conviction for these altcoin longs. HYPE exhibits the most significant conflict: its MARKUP phase is severely contradicted by a LEVERAGED SELL money flow, where current selling (price and CVD down) is accompanied by rising Open Interest, alongside elevated positive funding. This makes HYPE a low-conviction long despite its technical phase read. The overarching BULL macro regime generally favors long biases, but the specific funding and money flow dynamics on altcoins demand a selective approach and heightened risk awareness.",
+    "sentiment_summary": "The Fear & Greed Index at 12 (Extreme Fear) historically indicates a potential buy zone, creating a contrarian opportunity. This extreme fear, in conjunction with BTC's MARKUP phase, represents a divergence where sentiment is lagging behind potential underlying market strength. There are no overall funding-based crowding issues across the tracked coins, however, several individual altcoins show elevated positive funding. This suggests that while market-wide leverage isn't excessive, specific altcoin longs are getting crowded, which could make them susceptible to pullbacks.",
+    "money_flow_summary": "BTC, ETH, and SUI are all exhibiting 'BULL DIVERGENCE' money flow, a compelling signal where price has decreased, yet CVD shows strong buying, and Open Interest has risen. This indicates quiet accumulation and real demand entering the market despite superficial price weakness, suggesting potential for reversals. Conversely, HYPE's 'LEVERAGED SELL' flow is more concerning; price and CVD are both down, but Open Interest is rising significantly. This implies shorts are aggressively adding leverage on a downward move, creating a high-volatility environment with potential for a violent short squeeze if the market turns, but currently reflecting short-driven pressure.",
+    "consensus_summary": "BTC is the standout high-conviction setup today, with its MARKUP phase, Bull Divergence money flow, and negative funding all aligning to support a long position. Conversely, ETH, HYPE, and SUI are conflicted setups; while their technical phases are bullish, elevated funding rates and, in HYPE's case, a directly contradictory money flow, significantly reduce conviction. These conflicts suggest either sitting out or sizing down significantly for these altcoins.",
+    "position_actions": [],
+    "new_setups": [
+      {
+        "coin": "BTC",
+        "direction": "LONG",
+        "conviction": "high",
+        "rationale": "High conviction for a long position due to full alignment of signals: a strong MARKUP technical phase, a Bull Divergence money flow indicating hidden accumulation, and favorable negative funding (shorts paying longs)."
+      },
+      {
+        "coin": "ETH",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "Medium conviction for a long setup. While the ACCUMULATION phase and Bull Divergence money flow suggest underlying strength, elevated positive funding (longs crowding) creates a significant conflict and a headwind for further upside, alongside an expanding bearish MACD."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "Low conviction for a long. The bullish MARKUP phase is heavily countered by a LEVERAGED SELL money flow (indicating selling pressure from rising short interest) and elevated positive funding, resulting in major signal conflict."
+      },
+      {
+        "coin": "SUI",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "Medium conviction for a long. The ACCUMULATION phase and Bull Divergence money flow point to hidden accumulation, but high positive funding creates crowding risk and conflicts with the otherwise bullish signals."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 5,
+    "regime_note": "The macro regime is currently assessed as BULL (5/10). This implies a general market bias favoring long opportunities, aligning with the bullish technical phases observed for most coins. However, the moderate confidence score (65%) in this regime, coupled with specific signal conflicts on individual altcoins, suggests a need for selective entry and judicious risk sizing, rather than aggressive broad-market exposure.",
+    "risks": [
+      "Elevated positive funding rates for ETH, HYPE, and SUI indicate crowded long positions, increasing the risk of cascading liquidations if prices experience a downturn.",
+      "HYPE's conflicting signals (bullish phase vs. bearish money flow and funding) suggest high volatility and potential for whipsaw movements or continued downside against its technical phase.",
+      "While 'Extreme Fear' can be a contrarian signal, it also highlights overall market fragility and could precede further downside if the underlying bullish divergences don't materialize into price action.",
+      "Expanding bearish MACD readings for ETH, HYPE, and SUI, despite bullish EMA structures, indicate potential weakening momentum that could challenge their bullish technical phases."
+    ],
+    "confidence": "medium",
+    "takeaway": "Focus on high-conviction long opportunities in BTC, but approach altcoin longs with caution due to mixed signals, crowded funding, and potential for leverage-driven volatility.",
+    "oi_snapshot": {
+      "BTC": 2277836241.3508,
+      "ETH": 1087405141.254301,
+      "SOL": 287015435.808,
+      "HYPE": 1335743932.46564,
+      "SUI": 16289568.645475999
+    }
+  },
+  {
     "date": "2026-11-30",
     "file": "2026-11-30.md",
     "headline": "ETH Bearish High-Conviction Amidst Extreme Fear and Conflicting Signals Elsewhere",
