@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-02",
+    "file": "2026-12-02.md",
+    "headline": "Macro Regime WAIT at Score 1/10 Requires Defensive Short Staging as Markdowns Accelerate",
+    "market_analysis": "The macro regime sits at a defensive WAIT score of 1/10, driven by broad altcoin weakness (23% breadth) and capital outflows (-4.4% 24h MCap), creating an environment where counter-trend longs are unviable. Across the board, assets reside in Markdown or Distribution phases, aligning with the negative macro backdrop. BTC, ETH, and HYPE feature strong bear money flows characterized by falling prices, declining CVD, and liquidating open interest, confirming genuine structural selling rather than temporary shakeouts. Conversely, SOL and SUI exhibit leveraged-sell dynamics where OI expands alongside falling prices, introducing short-squeeze vulnerabilities despite a unified technical bias toward the downside. Funding rates remain largely uncrowded, though SOL and HYPE show mildly elevated funding at 11.0% APR. Signal agreement is strongest on SOL and HYPE with full 3/3 directional alignment, while BTC and ETH present 2/3 alignment due to neutral funding reads.",
+    "sentiment_summary": "The Fear & Greed Index reads 12, signaling extreme fear which historically acts as a buy zone, yet this sentiment completely conflicts with the immediate price and technical action showing active Markdowns. Funding-based crowding shows no extreme crowding on either side across tracked coins, removing immediate systemic squeeze risks from the funding structure. With zero Hyperliquid-specific headlines available to catalyst a narrative shift, price action must be dictated strictly by technical structures and capital flows. This creates a direct divergence between emotional extreme fear and cold structural continuation to the downside.",
+    "money_flow_summary": "BTC, ETH, and HYPE exhibit textbook strong bear flows where price, CVD, and OI all contract simultaneously, signaling active capital flight and long liquidation continuation. SUI and SOL present a contrasting leveraged-sell profile where CVD selling drives prices lower while open interest spikes by 6.4% to 8.8%, indicating aggressive short positioning entering the market. These leveraged flows on SOL and SUI introduce asymmetric squeeze risk if a reflexive bounce occurs, unlike the unencumbered liquidation flows seen in BTC, ETH, and HYPE.",
+    "consensus_summary": "SOL and HYPE stand out as high-conviction short setups boasting 3/3 signal agreement across phase, money flow, and funding. BTC, ETH, and SUI maintain 2/3 agreement, representing solid secondary opportunities but lacking total cross-signal harmony.",
+    "position_actions": [],
+    "new_setups": [
+      {
+        "coin": "SOL",
+        "direction": "SHORT",
+        "conviction": "high",
+        "rationale": "Phase is MARKDOWN with a 3/3 signal agreement across phase, money flow, and funding. Money flow shows a leveraged sell with rising OI that requires monitoring, but technicals confirm structure below all major EMAs."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "SHORT",
+        "conviction": "high",
+        "rationale": "Phase is MARKDOWN with full 3/3 directional agreement and strong bear money flow featuring falling price, CVD, and OI. R:R is robust at 4.69 with clear technical breakdown below EMA 20 and 50."
+      },
+      {
+        "coin": "BTC",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "Phase is MARKDOWN with 2/3 signal agreement, backed by strong bear capital outflows and uncrowded funding. Price is structurally compromised below the 20, 50, and 200 EMAs."
+      }
+    ],
+    "regime_verdict": "WAIT",
+    "regime_score": 1,
+    "regime_note": "A macro regime score of 1/10 with 45% confidence demands strict risk mitigation, reduced position sizing, and avoidance of counter-trend exposure. Broad alt breadth at 23% and falling market cap confirm capital preservation is the primary objective today.",
+    "risks": [
+      "Extreme Fear reading of 12 historically risks sudden mean-reversion counter-rallies despite ongoing Markdown structures.",
+      "Rising open interest alongside falling price in SOL and SUI creates short-squeeze vulnerability if sellers overextend.",
+      "Broad alt breadth of 23% and negative 24h MCap indicate systemic outflow pressure that can impair execution liquidity."
+    ],
+    "confidence": "high",
+    "takeaway": "Macro weakness and technical Markdowns heavily favor disciplined short execution while respecting extreme fear reversal risks.",
+    "oi_snapshot": {
+      "BTC": 2099499349.8211038,
+      "ETH": 1056679433.0903996,
+      "SOL": 305375804.1581801,
+      "HYPE": 1251244930.3897395,
+      "SUI": 17726095.913681995
+    }
+  },
+  {
     "date": "2026-12-01",
     "file": "2026-12-01.md",
     "headline": "BTC Shows Strong Multi-Signal Alignment for Longs Amidst Extreme Fear; Altcoins Face Funding Headwinds and Mixed Flows",
