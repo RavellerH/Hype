@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-04",
+    "file": "2026-12-04.md",
+    "headline": "Extreme Fear Coexists with SUI Strength While BTC Long Faces Markdown Pressure",
+    "market_analysis": "The macro regime sits firmly in a wait-and-see posture with a score of 1/10 and extreme fear at 6, accompanied by a 9.3% contraction in 24-hour market capitalization. Despite this broad weakness, individual coin structures show distinct divergence, particularly between the markdown regime on BTC and the markup structures on altcoins like SUI. For BTC, the technical phase is MARKDOWN with a 1-bull/6-bear consensus, matching a leveraged sell money flow read where OI expands while price and CVD decline, creating clear alignment across all three bearish signals. SUI presents a contrasting picture of technical markup paired with strong bull money flow, where expanding OI and positive CVD confirm real demand despite elevated 11.0% funding rates. HYPE and SOL display conflicting internal signals, as their markup phases are undermined by weak rallies or neutral money flows and elevated long funding. This creates a landscape where broad market fear conflicts with isolated pockets of genuine accumulation, demanding strict selectivity rather than broad exposure.",
+    "sentiment_summary": "The Fear & Greed index rests at 6, signaling extreme fear and historical buy zones, yet alt breadth sits at a weak 27% with falling capitalization pointing to active outflows. Funding-based crowding remains muted across tracked coins with no extremes, though individual coins show moderately elevated funding at 11.0% APR. This sentiment profile creates a direct conflict between macro fear and the localized markup phases seen in assets like SUI. Rather than validating a uniform bottom, sentiment highlights a fragmented market where systemic risk pressures the broader book while select tokens decouple.",
+    "money_flow_summary": "Money flow metrics reveal a clear split in market mechanics across the tracked assets. SUI stands out with a strong bull read characterized by rising prices, net positive CVD buying, and expanding open interest of +3.7%, confirming genuine incoming capital. BTC exhibits a leveraged sell profile where shorts are actively adding exposure into a declining price structure, raising squeeze risks. Meanwhile, HYPE shows a weak rally with rising prices on falling CVD and contracting open interest, indicating a fragile move driven by position unwinding rather than fresh demand.",
+    "consensus_summary": "BTC offers high-conviction agreement on the bearish side with total alignment across phase, money flow, and funding. SUI provides the cleanest bullish setup with multi-signal alignment supporting its markup structure. Conversely, SOL and HYPE remain conflicted with mixed money flows and funding headwinds, making them candidates to sit out or size down.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "close",
+        "reason": "The open BTC long conflicts directly with the technical phase (MARKDOWN, 6/7 bear consensus) and money flow (LEVERAGED SELL with expanding shorts). With all three directional signals agreeing on bearish continuation, holding this long position carries an unhedged trend risk despite the minor unrealized profit."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "SUI",
+        "direction": "LONG",
+        "conviction": "high",
+        "rationale": "SUI exhibits a strong markup phase with 5-bull consensus and a strong bull money flow read combining rising price, positive CVD, and expanding open interest. Despite a mildly elevated funding rate of 11% APR, the convergence of technical and flow alignment provides the best setup on the board."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "Although HYPE shows a markup phase, the money flow read points to a weak rally on falling CVD and contracting open interest, conflicting with the bullish structure. Elevated funding adds further friction, making this a low-conviction setup that requires caution."
+      },
+      {
+        "coin": "SOL",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "SOL signals conflict directly with a neutral money flow read and only 1/3 aligned directional signals despite a markup phase. Mixed CVD and declining open interest suggest a lack of clear institutional sponsorship, warranting a pass."
+      }
+    ],
+    "regime_verdict": "WAIT",
+    "regime_score": 1,
+    "regime_note": "A macro regime score of 1/10 with 45% confidence calls for defensive positioning, strict capital preservation, and heavily reduced size. Broad market outflows and weak alt breadth dictate that only multi-signal aligned setups like SUI justify capital commitment.",
+    "risks": [
+      "Broad alt breadth of 27% and a 9.3% drop in total market cap increase the vulnerability of all long positions to macro contagion.",
+      "Elevated funding rates at 11% APR across assets create ongoing drag for long-biased trades if momentum stalls.",
+      "Conflicting money flows on HYPE and SOL indicate fragile price action prone to sudden reversal on weak volume."
+    ],
+    "confidence": "medium",
+    "takeaway": "Extreme macro fear and broad outflows restrict high-conviction opportunities to tightly aligned technical leaders like SUI, while holding counter-trend longs like BTC is no longer statistically defensible.",
+    "oi_snapshot": {
+      "BTC": 2411438353.57796,
+      "ETH": 1238777448.6773407,
+      "SOL": 292027077.5088,
+      "HYPE": 1180834507.2360196,
+      "SUI": 18380130.969575997
+    }
+  },
+  {
     "date": "2026-12-02",
     "file": "2026-12-02.md",
     "headline": "Macro Regime WAIT at Score 1/10 Requires Defensive Short Staging as Markdowns Accelerate",
