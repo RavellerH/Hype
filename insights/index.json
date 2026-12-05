@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-05",
+    "file": "2026-12-05.md",
+    "headline": "Extreme Fear Coexists with Broad Markdown Phases Across All Tracked Assets",
+    "market_analysis": "The macro regime sits in a defensive WAIT stance with a low score of 1/10, underscored by extreme fear (9) and broad alt breadth weakness of 19%. All tracked assets—BTC, ETH, SOL, HYPE, and SUI—are firmly entrenched in MARKDOWN technical phases with strong bearish consensus counts. However, money flows show mixed characteristics, with BTC exhibiting a fragile weak rally on declining open interest (-5.2%) while altcoins like SOL and SUI display severe OI liquidations (-22.0% and -30.8% respectively) alongside net selling CVD. Funding rates present notable divergences, such as elevated 11.0% APRs on BTC, ETH, and HYPE despite bearish price action, while SUI shows extreme negative funding (-42.5% APR) indicating crowded short positioning. The primary conflict lies between extreme fear sentiment (historically a contrarian buy zone) and universally aligned bearish technical phases and money flows. Consequently, holding long exposure against a 3/3 bearish signal agreement on BTC runs directly counter to prevailing market structure.",
+    "sentiment_summary": "The Fear & Greed index prints an extreme 9, representing a historical buy zone, yet this sentiment directly conflicts with the universal MARKDOWN technical phases across all assets. Funding-based crowding shows no long-crowded assets, with SUI explicitly identified as crowded short. The absence of Hyperliquid-relevant headlines keeps focus purely on internal technical and structural dynamics. This extreme fear reading fails to spark accumulation, as falling market capitalization (-10.3%) confirms ongoing capital outflows rather than capitulation bottoms.",
+    "money_flow_summary": "CVD and OI reads reveal widespread distribution and position unwinding rather than genuine accumulation. BTC shows a weak rally characterized by rising price (+0.27%) against net selling CVD and falling OI (-5.2%), pointing to a fragile move driven by short covering rather than real demand. SOL and SUI display even more pronounced liquidations with OI plunging by 22.0% and 30.8% on weak upward price ticks. ETH and HYPE show neutral flow profiles where sideways price action coincides with steady OI bleed and continuous selling pressure via CVD.",
+    "consensus_summary": "BTC stands as the only asset with complete 3/3 directional signal agreement across phase, money flow, and funding, all pointing bearish. The watchlist altcoins (ETH, SOL, HYPE, SUI) show 2/3 agreement, mostly weighed down by neutral money flows or contrary funding rates like SUI's negative APR. Given the uniform bearish technical consensus, long positions should be closed immediately.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "close",
+        "reason": "Technical phase is MARKDOWN with a 7 bear consensus, conflicting entirely with the open long position. Money flow shows a weak rally with falling OI and net selling CVD, signaling an imminent reversal toward the $40,324 liquidation level."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "HYPE",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "Solid technical markdown phase with 6/6 bearish consensus and an acceptable R:R of 1.93 to TP1. Funding is elevated at 11.0% APR with longs crowding into a declining structure below all major EMAs."
+      },
+      {
+        "coin": "SUI",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "High R:R setup at 11.84 with a markdown technical phase and weak rally money flow (OI down 30.8%). Despite negative funding creating a cost drag, the structural downside momentum below EMAs supports continuation."
+      }
+    ],
+    "regime_verdict": "WAIT",
+    "regime_score": 1,
+    "regime_note": "The macro regime score of 1/10 and 'WAIT' status dictate extreme capital preservation and reduced position sizing. Broad alt breadth at 19% and falling market capitalization confirm a high-risk environment where new long risk must be avoided.",
+    "risks": [
+      "Extreme fear reading (9) carries historical potential for sharp, volatile relief squeezes if short crowding intensifies.",
+      "Negative SUI funding (-42.5% APR) creates an expensive ongoing carry cost for short positions.",
+      "Declining alt breadth (19%) and falling total market cap increase systemic slippage risk during rapid market drops."
+    ],
+    "confidence": "high",
+    "takeaway": "Universal markdown technical phases and weak rally money flows override extreme fear sentiment, mandating the closure of existing longs.",
+    "oi_snapshot": {
+      "BTC": 2287191270.7860045,
+      "ETH": 1030279163.6743999,
+      "SOL": 227852995.04,
+      "HYPE": 1120798093.6355996,
+      "SUI": 12722890.722624
+    }
+  },
+  {
     "date": "2026-12-04",
     "file": "2026-12-04.md",
     "headline": "Extreme Fear Coexists with SUI Strength While BTC Long Faces Markdown Pressure",
