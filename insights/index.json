@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-06",
+    "file": "2026-12-06.md",
+    "headline": "Extreme Fear Diverges from Neutral-to-Bearish Technicals Across the Board",
+    "market_analysis": "The macro regime sits at a low bull score of 3/10 with Extreme Fear at 8, yet price action and money flows show persistent downside pressure rather than a clear capitulation-to-buy setup. BTC demonstrates total signal conflict with a neutral technical phase, neutral money flow showing declining CVD and OI, and elevated 11.0% APR funding that indicates lingering long crowding despite the spot drawdown. HYPE displays a MARKUP technical phase with bullish moving averages and MACD expansion, but this directly conflicts with its leveraged-sell money flow where OI rises while price and CVD fall. No single asset today achieves full directional consensus across phase, money flow, and funding, rendering the environment low-conviction. The backdrop of falling market capitalization (-4.1%) combined with elevated funding rates on lingering longs suggests that leverage has not fully flushed out.",
+    "sentiment_summary": "The Fear & Greed index prints an extreme 8, a reading that historically signals deep capitulation zones, yet this contrasts sharply with a lack of true spot accumulation flows. SUI is explicitly noted as crowded short, while BTC and HYPE both carry elevated 11.0% APR funding despite weak price action, showing that retail longs are still paying a premium. This sentiment-to-price divergence means extreme fear is currently a reflection of sluggish alt breadth and falling market cap rather than a clean washed-out bottom. Without supportive CVD expansion, treating the headline fear index as an immediate buy signal would be trading a psychological metric against structural momentum.",
+    "money_flow_summary": "Money flow reads reveal a total absence of clean, organic accumulation across the tracked universe. BTC shows neutral money flow characterized by falling price (-0.48%), declining CVD selling pressure, and a 1.5% drop in open interest, pointing to quiet stagnation rather than active bids. HYPE presents a leveraged-sell profile where price drops 0.75% alongside falling CVD and rising open interest (+2.1%), confirming that aggressive short positioning is entering the book. This HYPE flow dynamic carries structural squeeze potential if price defends key levels, but right now it represents supply and leveraged friction rather than organic institutional demand.",
+    "consensus_summary": "Signal consensus is entirely absent today, with zero high-conviction assets where phase, money flow, and funding agree. BTC, ETH, and SOL are explicitly flagged as conflicted with one or fewer aligned signals, while HYPE manages only a 2/3 partial agreement marred by conflicting money flows. Given this widespread disagreement, all new directional setups should be treated with extreme caution or bypassed entirely.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "BTC exhibits severe signal conflict with a neutral technical phase, neutral-to-selling money flow, and elevated 11.0% APR funding dragging against the position despite a favorable cumulative funding history. With the position deep underwater at -17% PnL but liquidation sitting safely 47.6% away at $23k on 4x leverage, holding requires no immediate capital adjustment. However, the lack of directional agreement (1/3 signals) dictates patience rather than adding size into a stagnant trend."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "HYPE shows a bullish MARKUP phase with rising short-term EMAs and expanding MACD, but this conflicts directly with leveraged-sell money flow and elevated 11.0% funding where shorts are adding into falling CVD. The sub-1.0 risk-reward ratio (0.75) combined with a 2/3 signal split makes this an unfavorable entry point until money flows align with the technical phase."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 3,
+    "regime_note": "The macro regime score of 3/10 under a BULL classification with 55% confidence dictates reduced sizing and strict risk controls. Falling market capitalization (-4.1%) and neutral alt breadth mean capital preservation takes priority over aggressive deployment.",
+    "risks": [
+      "Persistent funding drag from elevated 11.0% APR rates on BTC and HYPE despite weak spot price action",
+      "False-positive extreme fear reading (8) failing to trigger an immediate spot-driven capitulation bounce",
+      "Leveraged-sell dynamics in HYPE indicating aggressive short additions that could deepen near-term drawdowns"
+    ],
+    "confidence": "high",
+    "takeaway": "Conflicting technicals, neutral-to-bearish money flows, and stubborn long funding advise capital preservation over forced positioning.",
+    "oi_snapshot": {
+      "BTC": 2253653906.57368,
+      "ETH": 1062918599.3240494,
+      "SOL": 254373168.58799997,
+      "HYPE": 1144841940.6899998,
+      "SUI": 12280799.556584
+    }
+  },
+  {
     "date": "2026-12-05",
     "file": "2026-12-05.md",
     "headline": "Extreme Fear Coexists with Broad Markdown Phases Across All Tracked Assets",
