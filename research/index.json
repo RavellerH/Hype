@@ -1,5 +1,26 @@
 [
   {
+    "week": "2026-W49",
+    "file": "2026-W49.md",
+    "week_start": "2026-11-29",
+    "week_end": "2026-12-06",
+    "title": "HYPE Market Structure and Derivatives Positioning: Weekly Research Report (Nov 29 - Dec 6, 2026)",
+    "summary": "Throughout the week, HYPE exhibited notable resilience and isolated rallies against a deeply entrenched macro backdrop of 'Extreme Fear' (Fear & Greed Index lingering between 6 and 19). However, market structure transitioned from modest early-week long premiums to a persistent, uniform funding baseline (+0.0013%) accompanied by high perpetual turnover and elevated open interest. Despite robust protocol fundamentals, including a HyperEVM TVL holding near $2.1B to $2.4B, the combination of stagnant funding and declining spot prices late in the week highlights a lingering long bias and squeeze vulnerability.",
+    "market_structure": "The week began with modest positive funding rates (+0.0010% to +0.0026%) as HYPE rallied nearly 10% on December 1. By December 2, funding rates abruptly locked into a uniform +0.0013% across major assets (BTC, ETH, SOL, HYPE) and remained anchored there through December 6, indicating a total lack of directional conviction or leveraged bias among participants. Open interest hovered around $1.09B to $1.35B while daily perpetual volumes routinely spiked into the double-digit billions, signaling heavy intraday churning. A critical structural shift occurred by December 5 and 6, where HYPE suffered spot drawdowns (-4.47%) while its 8-hour funding rate stubbornly remained positive at +0.0013%, exposing leveraged longs to ongoing squeeze risks.",
+    "onchain_trends": "HyperEVM TVL started the week strong at $2.33B on November 30, peaked near $2.45B on December 1, and gradually tapered down to $2.13B by December 6. Despite the contraction in locked value, protocol utility remained substantial. Perpetual volume stayed exceptionally high across the week, ranging from $4.23B on quieter days up to $24.41B on December 3, confirming deep secondary market liquidity and continuous high-throughput activity on the platform independent of macro fear.",
+    "risks": [
+      "Extreme macro fear (Fear & Greed Index dropping as low as 6 on Dec 4 and 8 on Dec 6) creates a severe systemic divergence with HYPE's higher-beta exposure and elevated open interest ($1.13B on Dec 6).",
+      "Persistent positive funding rates (+0.0013%) during spot price declines (notably a -4.47% drop on Dec 5) indicate misaligned, sticky long positioning that is vulnerable to cascading liquidations.",
+      "A uniform +0.0013% funding rate across major assets mid-to-late week points to complacent market positioning and a lack of directional conviction that leaves the order book fragile to sudden volatility expansions."
+    ],
+    "opportunities": [
+      "Persistent high daily perpetual volume (ranging from $4.23B to $24.41B) provides deep secondary liquidity for executing large directional or arbitrage trades.",
+      "HyperEVM TVL holding firmly above $2.1B acts as a fundamental valuation floor that separates underlying network utility from short-term derivative price fluctuations."
+    ],
+    "confidence": "medium",
+    "outlook": "HYPE enters the coming week sitting near $59.90, compressed between robust platform liquidity and severe macroeconomic headwinds. Without a catalyst to break the stagnant +0.0013% funding baseline or resolve the persistent long bias during spot weakness, the asset remains vulnerable to further range-bound chop or sharp liquidations if broader market fear deepens."
+  },
+  {
     "week": "2026-W48",
     "file": "2026-W48.md",
     "week_start": "2026-11-22",
