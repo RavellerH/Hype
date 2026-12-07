@@ -1,5 +1,46 @@
 [
   {
+    "date": "2026-12-07",
+    "file": "2026-12-07.md",
+    "headline": "SUI and BTC Exhibit High-Conviction Bullish Alignment While ETH and SOL Show Suspect Squeeze Mechanics",
+    "market_analysis": "The macro regime sits at a BUY score of 6/10, supported by broad altcoin breadth of 81% and rising market capitalization inflows, creating a constructive backdrop for risk assets. Bitcoin (BTC) maintains a structural markup phase with strong bullish money flow and expanding open interest, signaling genuine accumulation despite being held in an open position at a drawdown. SUI stands out as the highest-conviction setup across the entire board, boasting a clean three-for-three agreement between its markup phase, strong net buying CVD, expanding open interest, and negative funding rates. Conversely, both ETH and SOL exhibit conflicting signals where price markup coincides with falling CVD, indicating that their upward moves are driven by short squeezes rather than organic spot demand. HYPE displays a leveraged sell flow profile where price and CVD drift lower while open interest expands, pointing to aggressive short positioning that carries squeeze vulnerability. Traders must strictly differentiate between SUI's multi-signal confirmation and the suspect, leverage-dependent mechanics dominating ETH and SOL.",
+    "sentiment_summary": "The Fear & Greed Index reads an extreme 6, which historically serves as a major buy zone contrarian signal, aligning directly with the positive macro regime score and 81% alt breadth. Funding-based crowding across all tracked coins remains entirely uncrowded, meaning there is zero systemic leverage overload in either direction. This creates a stark divergence where extreme sentiment fear clashes with robust internal market breadth and rising inflows, favoring risk-on positioning. Sentiment ultimately agrees with the underlying technical markup phases rather than the surface-level fear in the broader retail narrative.",
+    "money_flow_summary": "Money flow reads reveal a sharp divide between organic accumulation and fragile leverage positioning across the asset suite. SUI and open-position BTC display robust 'Strong Bull' signatures, characterized by rising prices, net positive CVD, and expanding open interest that confirms true buying demand. In contrast, ETH and SOL show 'Suspect Pump' mechanics where price pushes higher while CVD drops, proving that these rallies rely on liquidating trapped shorts rather than sustained capital inflows. HYPE shows a 'Leveraged Sell' configuration where falling prices and negative CVD meet rising open interest, highlighting aggressive short participation that could rapidly unwind if price defends key structural levels.",
+    "consensus_summary": "SUI is the sole high-conviction setup exhibiting absolute three-signal agreement across technical phase, money flow, and funding. BTC also demonstrates solid alignment with its technical markup and strong bull flow, supporting the existing long position. ETH and SOL are highly conflicted with only one of three signals aligning, making them prime candidates to sit out or avoid initiating new exposure.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "Technical phase remains in MARKUP with strong bullish money flow and expanding open interest, aligning positively with the open long position despite the minor unrealized loss. Funding drag is favorable with a cumulative tailwind, and liquidation distance is exceptionally safe at over 52% away from mark."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "SUI",
+        "direction": "LONG",
+        "conviction": "high",
+        "rationale": "SUI is the only tracked asset with complete 3/3 directional signal agreement, combining a strong markup phase with authentic demand-driven money flow and negative funding. The setup offers an exceptional risk-reward ratio of 18.37 with tight stop-loss parameters below current market structure."
+      }
+    ],
+    "regime_verdict": "BUY",
+    "regime_score": 6,
+    "regime_note": "The macro regime score of 6/10 with 70% confidence validates taking selective long exposure on high-conviction setups. Altcoin breadth at 81% confirms capital is actively rotating into alts, allowing for standard position sizing on verified signals like SUI.",
+    "risks": [
+      "Suspect pump mechanics on ETH and SOL driven entirely by short squeezes rather than organic spot demand create sharp reversal risks.",
+      "BTC remains below its 200-day EMA, indicating that the current markup is taking place within a broader macro downtrend structure.",
+      "HYPE displays elevated 11% APR funding with leveraged short accumulation, creating high volatility and potential whipsaw risk around entry thresholds."
+    ],
+    "confidence": "high",
+    "takeaway": "Prioritize high-conviction multi-signal alignment in SUI and BTC while ignoring suspect, squeeze-driven upside in conflicted assets.",
+    "oi_snapshot": {
+      "BTC": 2385319732.94804,
+      "ETH": 1171677924.7272,
+      "SOL": 274199941.3675199,
+      "HYPE": 1182618905.5768797,
+      "SUI": 13466810.409598002
+    }
+  },
+  {
     "date": "2026-12-06",
     "file": "2026-12-06.md",
     "headline": "Extreme Fear Diverges from Neutral-to-Bearish Technicals Across the Board",
