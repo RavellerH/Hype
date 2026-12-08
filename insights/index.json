@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-08",
+    "file": "2026-12-08.md",
+    "headline": "Extreme Fear Diverges With Spot-Driven Altcoin Markup While BTC Stalls",
+    "market_analysis": "The market presents a distinct divergence between extreme fear sentiment (index at 7) and resilient spot-driven price action across major altcoins. ETH, SOL, HYPE, and SUI all display spot-driven money flows where CVD is rising alongside price while open interest contracts, pointing to organic spot accumulation and short covering rather than leveraged froth. However, funding rates sit at 11% APR across these assets, creating a direct conflict where funding leans bearish/crowded against the bullish technical phases and spot money flows. BTC remains the laggard with neutral money flow and only 1/3 directional signals aligned, keeping open book risk isolated to a single underwater position. Across the board, technical markup phases and spot demand conflict with elevated funding and macro outflows (-4.3% market cap), dictating a defensive sizing approach despite attractive setups.",
+    "sentiment_summary": "The Fear & Greed Index prints extreme fear at 7, historically acting as a macro buy zone, yet aggregate market capitalisation fell 2.4% over 24 hours with outflows present. Funding rates across tracked coins register at a uniform 11% APR, showing minor long crowding that conflicts with the severe fear expressed in sentiment indices. No high-conviction consensus exists among tracked assets as funding rates persistently clash with bullish technical phases. This creates a classic sentiment divergence where absolute fear coexists with steady spot accumulation in alts.",
+    "money_flow_summary": "Money flows for ETH, SOL, HYPE, and SUI are classified as spot-driven, characterised by rising prices and ascending CVD alongside contracting open interest (-1.1% to -5.9%). This specific combination indicates organic buying pressure and short covering rather than aggressive leverage expansion. BTC stands apart with a neutral money flow profile, showing flat price action, declining CVD selling, and a 7.3% drop in open interest that highlights a lack of clear directional conviction. The absence of leveraged long squeezes in alts provides a healthier foundation than typical markup phases, though funding drag warrants caution.",
+    "consensus_summary": "No assets achieve high-conviction 3/3 signal agreement today, as elevated 11% APR funding rates conflict with bullish technical phases and spot-driven money flows across all prospective setups. BTC is actively conflicted with only 1/3 signals aligned, leaving the sole open position in a low-conviction state. Consequently, all new setups and existing holdings demand reduced sizing and tight risk management.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "BTC exhibits low-conviction alignment with only 1/3 signals agreeing (bullish phase vs neutral flow and bearish funding). While unrealized PnL is minimal (-$1.73) and liquidation distance is comfortable at 51.7%, the lack of money flow momentum advises holding rather than adding or closing prematurely."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "SUI",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "SUI boasts the strongest technical consensus among tracked assets (8bull/1bear, score 1) paired with spot-driven buying and an attractive 5.60 R:R. The setup is slightly tempered by conflicting 11% APR funding, justifying a medium rather than high conviction rating."
+      },
+      {
+        "coin": "ETH",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "ETH shows solid markup phase structure (4bull/1bear) and spot-driven CVD expansion with a favorable 5.39 R:R ratio. Conflicting elevated funding requires disciplined risk execution against the tight stop-loss."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 3,
+    "regime_note": "The macro regime is BULL with a low score of 3/10 and 55% confidence, underscored by falling market capitalization and extreme fear. This fragile regime environment dictates reduced position sizing and strict adherence to stop-losses.",
+    "risks": [
+      "Uniform 11% APR funding across altcoins creates persistent carry drag that conflicts with spot-driven upside.",
+      "Macro outflows (-4.3% MCap 24h) threaten to invalidate spot-driven markup phases if broader liquidity contracts further.",
+      "Extreme fear sentiment (7) can trigger sudden, sharp liquidations if leveraged participants attempt to chase spot momentum."
+    ],
+    "confidence": "medium",
+    "takeaway": "Spot-driven altcoin accumulation offers selective long opportunities, but extreme fear and conflicting funding rates mandate strict risk control.",
+    "oi_snapshot": {
+      "BTC": 2211406006.9453845,
+      "ETH": 1135744453.652215,
+      "SOL": 257955698.54135805,
+      "HYPE": 1138305925.3350406,
+      "SUI": 13322045.23488
+    }
+  },
+  {
     "date": "2026-12-07",
     "file": "2026-12-07.md",
     "headline": "SUI and BTC Exhibit High-Conviction Bullish Alignment While ETH and SOL Show Suspect Squeeze Mechanics",
