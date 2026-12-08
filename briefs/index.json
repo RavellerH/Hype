@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-08",
+    "file": "2026-12-08.md",
+    "headline": "HYPE Retracts to $59.70 Amid Broad Extreme Fear and Flatized Funding Across Perpetuals",
+    "market_analysis": "HYPE declined 3.09% over the 24-hour period to settle at $59.70, accompanied by a heavy total perpetual volume of $6.46 billion. Notably, the 8-hour funding rate across HYPE and every tracked major—BTC, ETH, SOL, HYPE, and SUI—was locked at an identical +0.0013%, a uniform baseline that signals compressed market-wide directional conviction despite the price drawdown. HYPE open interest sits at $1.13 billion, matching ETH's exact open interest figure of $1.13 billion, which points to a localized capital parity between the native asset and the leading altcoin layer-1. This price drop occurs against a backdrop of Extreme Fear with a Fear & Greed Index reading of 7, indicating that the negative 3.09% movement aligns with broader macro sentiment rather than isolated token distress. However, the uniform positive funding across all assets during a severe fear regime reveals that longs are still technically paying shorts, suggesting the liquidation pressure may not yet be fully flushed.",
+    "risks": [
+      "A severely depressed Fear & Greed Index of 7 creates persistent tail risk for sudden liquidity cascades across all tracked open interest pools.",
+      "HYPE open interest matching ETH at $1.13 billion exposes the token to correlated sector liquidations if Ethereum experiences heightened volatility.",
+      "Uniform +0.0013% funding rates across all major perps during a down-day indicate lack of aggressive short positioning to balance long bias in an extreme fear market."
+    ],
+    "opportunities": [
+      "HyperEVM TVL stands at $2.16 billion, offering a substantial capital base within the application layer that is isolated from pure perpetual leverage swings.",
+      "High 24-hour perp volume of $6.46 billion ensures deep execution liquidity for tactical positioning around the $59.70 price level."
+    ],
+    "news_summary": "The available context lacks traditional qualitative headlines, providing instead a stark quantitative read dominated by a Fear & Greed Index of 7. This extreme fear sentiment strictly agrees with the negative price action observed in HYPE's 3.09% drop. However, the sentiment conflicts with the persistent positive funding rates (+0.0013%) across the board, implying that market participants are not aggressively pivoting to net-short exposure despite the existential macro fear.",
+    "confidence": "high",
+    "takeaway": "HYPE trades lower at $59.70 under extreme macro fear while maintaining uniform positive funding and elevated volume relative to its open interest base."
+  },
+  {
     "date": "2026-12-07",
     "file": "2026-12-07.md",
     "headline": "HYPE Gains 5.16% to $62.43 Amid Flat Funding and Extreme Market Fear",
@@ -2123,23 +2141,5 @@
     "news_summary": "The provided context does not include any specific news headlines or external market-moving events for Hyperliquid or the broader crypto market. Therefore, no direct assessment of news sentiment can be made, nor can a comparison between news and the observed price and funding data be drawn.",
     "confidence": "medium",
     "takeaway": "HYPE has shown modest positive price action and a minor long bias in its funding rates, contrasting with a broader market sentiment of 'Extreme Fear', though the overall market environment remains a significant external factor for its sustained performance."
-  },
-  {
-    "date": "2026-07-30",
-    "file": "2026-07-30.md",
-    "headline": "HYPE Price Dips Slightly Amidst Broadly Neutral Funding and Significant Open Interest",
-    "market_analysis": "HYPE experienced a modest price decline of 0.67% over the last 24 hours, settling at 54.16. This slight negative price action occurred concurrently with a very low, yet positive, 8-hour funding rate of +0.0013%. Notably, this funding rate is identical across major assets like BTC, ETH, SOL, and SUI, suggesting a broad market trend of slight long bias rather than a HYPE-specific conviction. Despite the modest price dip, HYPE's open interest remains substantial at 1.21B, positioning it significantly above other altcoins such as SOL (334.1M) and SUI (21.5M), though it trails BTC (2.16B) and ETH (1.84B). The total perpetual volume on Hyperliquid for the period was 4.47B. The combination of a slight price decrease and flat, low positive funding alongside robust open interest indicates a relatively neutral but slightly cautious short-term sentiment for HYPE within the broader market context.",
-    "risks": [
-      "The overall market sentiment is characterized by 'Fear', as indicated by the Fear & Greed Index at 28.",
-      "HYPE's slight 24-hour price decline of 0.67% suggests minor bearish pressure or lack of immediate buying conviction.",
-      "The consistently low funding rate of +0.0013% across multiple assets, including HYPE, indicates limited conviction from market participants for significant price appreciation, potentially making assets vulnerable to sudden shifts in sentiment."
-    ],
-    "opportunities": [
-      "HYPE's open interest of 1.21B demonstrates significant market engagement and liquidity for the token, indicating active trading interest.",
-      "The HyperEVM Total Value Locked (TVL) at 1.20B suggests robust underlying platform health and continued ecosystem activity, which could be a positive factor for HYPE token value."
-    ],
-    "news_summary": "The provided data does not include specific news headlines or qualitative market updates. Therefore, it is not possible to synthesize news sentiment or determine agreement or conflict with the observed price action and funding data.",
-    "confidence": "medium",
-    "takeaway": "HYPE shows a slight price decline amid broadly neutral funding and strong open interest, reflecting a cautious but engaged market within a fearful broader crypto environment."
   }
 ]
