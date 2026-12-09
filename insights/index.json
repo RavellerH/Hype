@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-09",
+    "file": "2026-12-09.md",
+    "headline": "Spot-Driven Bids in SOL and HYPE Contrast with Weak-Rally Fragility in BTC and ETH",
+    "market_analysis": "The market presents a clear structural divide between spot-driven continuation setups and fragile, leverage-thin rallies. SOL and HYPE show genuine accumulation characteristics, combining MARKUP phases with rising spot CVD while open interest declines, indicating uncrowded short-covering and organic spot buying. Conversely, BTC and ETH exhibit weak-rally money flows where price edges higher on net-selling CVD and falling OI, pointing to a lack of genuine buying pressure and a heightened risk of reversal. BTC's open long position sits at a deep unrealized loss with 2/3 directional agreement, balanced by a negative funding tailwind but undermined by bearish internal money flows. SUI presents a completely conflicted picture with a distribution phase clashing against neutral money flow and low funding, offering no directional edge. Overall, signals across the board lack universal alignment, with zero coins achieving a pristine 3/3 consensus.",
+    "sentiment_summary": "The Fear & Greed Index reads an extreme 5, a historical buy zone that typically precedes macro reversals, yet alt breadth remains depressed at 39% and market capitalization is flat. Funding-based crowding is entirely absent across all tracked coins, meaning neither excessive long leverage nor trapped short squeezes are currently distorting the order books. This extreme fear sentiment strongly conflicts with the lack of panic liquidation in open interest, suggesting a market frozen in disbelief rather than undergoing a flush. While the macro regime score of 3/10 flags a conservative stance, the extreme fear reading provides a constructive backdrop for selective spot-backed long setups.",
+    "money_flow_summary": "Money flows diverge sharply between speculative fragility and authentic spot demand. SOL and HYPE display spot-driven profiles where price and CVD rise concurrently while OI ticks down, confirming that moves are backed by actual capital rather than over-leveraged derivative positioning. BTC and ETH show classic weak-rally signatures characterized by positive price action accompanied by net-selling CVD and contracting open interest, signaling an exhausting move higher driven by thin liquidity. SUI remains trapped in a neutral flow regime where flat price action, declining OI, and persistent selling CVD cancel out any clear directional conviction.",
+    "consensus_summary": "High-conviction alignment across technical phase, money flow, and funding is completely absent today, leaving traders with only partial signal confluence. SOL and HYPE represent the strongest available opportunities with 2/3 agreement supported by spot-driven capital inflows. SUI and BTC remain highly conflicted with mixed or bearish internal mechanics, warranting strict risk management or avoidance.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "BTC maintains 2/3 signal agreement with a bullish MARKUP phase and favorable negative funding (-3.8% APR), though the money flow reads as a fragile weak rally on declining OI. Given the safe distance to liquidation (52.5%) and existing unrealized loss, holding makes sense while monitoring for a break of the EMA 20/50 structure."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "SOL",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "SOL exhibits a solid MARKUP phase backed by spot-driven accumulation where CVD rises alongside falling open interest. With a favorable 3.33 R:R and low uncrowded funding at 5.5% APR, it offers the cleanest technical profile among new setups despite trading below the 200 EMA."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "HYPE shows robust technical consensus (5bull/1bear) in a MARKUP phase supported by spot buying and declining open interest. Funding remains low at 9.6% APR, and while the R:R of 2.05 is modest, the internal money flow agrees with the directional bias."
+      },
+      {
+        "coin": "ETH",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "ETH shows conflicting signals with a weak-rally flow profile (net-selling CVD on price gains) and elevated funding at 10.5% APR suggesting early long crowding. Sizing should be minimal or avoided entirely given the lack of robust flow agreement."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 3,
+    "regime_note": "A macro regime score of 3/10 with 55% confidence dictates a cautious, risk-managed sizing approach across all active positions and new entries. Capital allocation should be scaled down to reflect broad alt breadth weakness (39%) despite the extreme fear buy signal.",
+    "risks": [
+      "Weak-rally money flows in BTC and ETH could rapidly reverse into aggressive downside continuation if spot support fails.",
+      "Broad alt breadth at 39% indicates persistent underlying weakness across the wider market, limiting the durability of altcoin rallies.",
+      "Macro regime score of 3/10 reflects a fragile environment where low confidence can invalidate short-term technical breakouts."
+    ],
+    "confidence": "medium",
+    "takeaway": "Spot-led accumulation in SOL and HYPE provides selective long opportunities, but weak money flows in BTC and ETH require disciplined risk management.",
+    "oi_snapshot": {
+      "BTC": 2196609174.891232,
+      "ETH": 1092474873.8174999,
+      "SOL": 257288935.0962,
+      "HYPE": 1133864212.3918998,
+      "SUI": 12740062.321719998
+    }
+  },
+  {
     "date": "2026-12-08",
     "file": "2026-12-08.md",
     "headline": "Extreme Fear Diverges With Spot-Driven Altcoin Markup While BTC Stalls",
