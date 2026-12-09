@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-09",
+    "file": "2026-12-09.md",
+    "headline": "HYPE Gains 1.92% to $60.48 Amid Extreme Fear, Matching ETH Open Interest at $1.12B",
+    "market_analysis": "HYPE edged up 1.92% over the 24-hour period to trade at $60.48, supported by a 24-hour perp volume of $4.39B and an open interest of $1.12B that matches ETH's exact OI scale. The 8-hour funding rate for HYPE sits mildly positive at +0.0013%, closely mirroring BTC (+0.0012%) and ETH (+0.0012%), indicating subdued leverage demand despite the price uptick. This modest funding relative to a $1.12B open interest suggests that the price action is not being driven by aggressive leveraged long chasing. Notably, this price resilience occurs against a broader market backdrop characterized by extreme macro sentiment, with the Fear & Greed Index registering at a desolate level of 5. While the volume-to-OI profile points to stable baseline liquidity, the lack of a strong positive funding divergence means the current upward drift lacks speculative conviction.",
+    "risks": [
+      "The Fear & Greed Index reads 5 (Extreme Fear), creating severe macro vulnerability despite HYPE's 1.92% daily gain.",
+      "HYPE open interest matches ETH at $1.12B while commanding a much smaller asset footprint, concentrating structural leverage risk.",
+      "Funding rates remain stagnant across major assets (HYPE at +0.0013%, BTC/ETH at +0.0012%), signaling that spot bids lack derivative momentum backing."
+    ],
+    "opportunities": [
+      "HyperEVM TVL stands at a robust $2.18B, providing underlying fundamental depth independent of short-term perp fluctuations.",
+      "Solid 24-hour perp volume of $4.39B ensures deep liquidity for execution across major pairs."
+    ],
+    "news_summary": "The provided context contains no external news headlines or qualitative summaries to synthesize against the quantitative data. Consequently, market sentiment must be inferred entirely from the extreme fear reading of 5 and the stable funding metrics. This creates a direct conflict between the quantitative resilience of HYPE holding $60.48 with $4.39B in volume and the paralyzed sentiment indicated by the Fear & Greed Index. Without auxiliary headlines, the narrative is strictly governed by the divergence between high structural TVL ($2.18B HyperEVM) and extreme macro fear.",
+    "confidence": "medium",
+    "takeaway": "HYPE maintains a steady $60.48 price level and $1.12B open interest despite extreme macro fear, though minimal funding expansion indicates a lack of aggressive speculative participation."
+  },
+  {
     "date": "2026-12-08",
     "file": "2026-12-08.md",
     "headline": "HYPE Retracts to $59.70 Amid Broad Extreme Fear and Flatized Funding Across Perpetuals",
@@ -2121,25 +2139,5 @@
     "news_summary": "The Hyperliquid ecosystem continues to demonstrate fundamental strength, with HyperEVM TVL reaching 1.19B. This positive indicator of platform adoption and activity stands in contrast to the prevailing market sentiment, which is marked by 'Fear' with the Fear & Greed Index at 27. While the HYPE token price decline of 4.91% aligns with the broader bearish market mood, the consistent growth in HyperEVM TVL suggests a divergence between the token's short-term price action and the platform's underlying health and expansion.",
     "confidence": "medium",
     "takeaway": "HYPE's recent price dip aligns with general market fear, yet underlying positive funding and significant open interest suggest a persistent long bias for the asset. The platform's ecosystem metrics, such as HyperEVM TVL, continue to indicate fundamental growth independent of daily token price fluctuations."
-  },
-  {
-    "date": "2026-07-31",
-    "file": "2026-07-31.md",
-    "headline": "HYPE Shows Modest Gains Amidst Broad Market 'Extreme Fear' with Low Positive Funding",
-    "market_analysis": "Hyperliquid's native token, HYPE, registered a 1.98% price increase, reaching $55.09 over the past 24 hours. This upward movement was accompanied by a slightly positive 8-hour funding rate of +0.0013%, suggesting a cautious but persistent long bias among perpetual traders for HYPE. The open interest for HYPE stands at 1.22B, indicating significant notional value held in futures positions. While the total perpetual volume across Hyperliquid reached 2.76B, specific HYPE volume data is not provided to contextualize its contribution. The positive price action aligning with positive, albeit low, funding generally indicates modest market support for the recent move, though the minimal funding rate suggests limited conviction for aggressive further upside.",
-    "risks": [
-      "The broader market sentiment, indicated by a Fear & Greed Index of 25 ('Extreme Fear'), poses a significant macro risk, potentially overriding HYPE's independent performance and leading to wider market sell-offs.",
-      "HYPE's 8-hour funding rate of +0.0013% is positive but notably low, suggesting that while there is a long bias, conviction may be weak, potentially indicating sensitivity to reversals or a lack of strong buying pressure.",
-      "Bitcoin's negative 8-hour funding rate of -0.0002% signals a bearish bias for the market's leading asset, which could exert downward pressure on the overall crypto market, including HYPE.",
-      "The HyperEVM TVL of 1.23B is closely aligned with HYPE's open interest of 1.22B, indicating a strong correlation between platform liquidity and token-specific derivatives interest. Any material decrease in HyperEVM TVL could directly impact HYPE's market sentiment and valuation."
-    ],
-    "opportunities": [
-      "HYPE's positive price performance (+1.98%) in a climate of 'Extreme Fear' suggests potential relative strength or specific investor interest, potentially positioning it as a standout performer in a challenging market.",
-      "Despite being low, the consistent positive funding rate for HYPE (+0.0013%) indicates that some participants are willing to pay a premium to maintain long positions, providing an underlying support mechanism for the token's price.",
-      "The robust Hyperliquid total perpetual volume of 2.76B over 24 hours demonstrates active participation and liquidity on the platform, which can provide a favorable environment for trading HYPE."
-    ],
-    "news_summary": "The provided context does not include any specific news headlines or external market-moving events for Hyperliquid or the broader crypto market. Therefore, no direct assessment of news sentiment can be made, nor can a comparison between news and the observed price and funding data be drawn.",
-    "confidence": "medium",
-    "takeaway": "HYPE has shown modest positive price action and a minor long bias in its funding rates, contrasting with a broader market sentiment of 'Extreme Fear', though the overall market environment remains a significant external factor for its sustained performance."
   }
 ]
