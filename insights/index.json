@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-11",
+    "file": "2026-12-11.md",
+    "headline": "Severe Macro Outflows and Unanimous Markdown Phases Drive High-Conviction Short Alignment",
+    "market_analysis": "The market is firmly entrenched in a macro risk-off regime characterized by a falling market cap (-5.9%), weak alt breadth (31%), and a fragile macro score of 1/10. Across the board, tracked assets like BTC, SOL, ETH, HYPE, and SUI are exhibiting unified MARKDOWN technical phases with zero bullish consensus. Money flow reads completely support this distribution, showing falling prices alongside declining CVD and dropping open interest (OI), confirming real aggressive selling and long capitulation rather than short squeezes. Funding rates remain largely uncrowded except for elevated rates in BTC and SOL, creating an intriguing friction point where longs are paying a tax despite a strong bearish trend. Crucially, the trader's open BTC long position directly conflicts with the prevailing 3/3 bearish signal agreement, rendering it an unhedged counter-trend hazard. Meanwhile, the new setups for ETH, SOL, HYPE, and SUI all display strong multi-signal alignment on the short side, matching the broader downward liquidity drain.",
+    "sentiment_summary": "The Fear & Greed Index sits at an extreme 5, which historically acts as a deep value buy zone (+2), yet this sentiment measure directly conflicts with the immediate price and technical action. Market participants are gripped by extreme fear, but price discovery is downward with sharp outflows and widespread MARKDOWN phases rather than stabilizing into an accumulation base. Funding-based crowding shows no extreme imbalances across the tracked coins, indicating that the current down-move is driven by organic spot selling and de-risking rather than a leveraged long squeeze cascade. With no recent Hyperliquid-relevant headlines to alter the narrative, technical momentum and money flows completely dictate the tape over psychological sentiment indicators.",
+    "money_flow_summary": "Every single tracked asset displays a 'Strong Bear' money flow profile defined by falling prices, net-negative CVD selling pressure, and contracting open interest. This exact combination — price, CVD, and OI all falling simultaneously — indicates real supply hitting the order books as trapped longs quietly exit and liquidations or stop-outs clear out remaining inventory. There are no signs of leverage-driven squeeze dynamics or quiet institutional accumulation in these metrics; capital is actively fleeing the entire asset class. Consequently, continuation of the markdown is statistically favored over any mean-reversion bounces.",
+    "consensus_summary": "High-conviction alignment is overwhelmingly skewed toward the short side, with BTC and SOL demonstrating full 3/3 signal consensus (technical phase, money flow, and funding all bearish). ETH, HYPE, and SUI present strong 2/3 alignment with bearish phases and heavy selling flows, backed by uncrowded funding rates. There are zero conflicted or mixed-signal setups today, making high-conviction short strategies clean while holding long positions represents an isolated, low-probability gamble against the tape.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "close",
+        "reason": "The position is currently underwater with the technical phase in a severe MARKDOWN (0/7 bullish consensus), strong bearish money flow showing falling CVD and OI, and 3/3 directional signals actively conflicting with the long bias."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "SOL",
+        "direction": "SHORT",
+        "conviction": "high",
+        "rationale": "Displays 3/3 signal agreement with a MARKDOWN phase (0/8 bull consensus), strong bear money flow, and elevated 11.0% APR funding where trapped longs are paying a sustained drag."
+      },
+      {
+        "coin": "ETH",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "Clean 2/3 bearish signal agreement featuring a MARKDOWN phase and aggressive CVD selling with contracting OI, offering a favorable 3.78 R:R structure."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "Aligned MARKDOWN phase and strong bear money flow with an attractive 7.00 R:R setup, backed by low uncrowded funding."
+      },
+      {
+        "coin": "SUI",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "Solid 2/3 signal agreement showing persistent distribution, falling OI, and expanding bearish MACD momentum in line with macro outflows."
+      }
+    ],
+    "regime_verdict": "WAIT",
+    "regime_score": 1,
+    "regime_note": "A macro regime score of 1/10 and a 'WAIT' instruction mandate extreme capital preservation, defensive sizing, and strict adherence to stop-losses. Broad weakness (31% alt breadth) and contracting market cap mean any long exposure is high-risk, prioritizing short execution or flat positioning.",
+    "risks": [
+      "Extreme fear reading of 5 could spark sudden, violent counter-trend short squeezes if macro sentiment flips on thin holiday liquidity.",
+      "Elevated funding rates on BTC and SOL could induce friction or sudden volatility spikes if late shorts overextend.",
+      "Macro outflows (-5.9% MCap 24h) create systemic slippage risk across all altcoin order books during execution."
+    ],
+    "confidence": "high",
+    "takeaway": "Respect the unanimous markdown structure and cut counter-trend longs immediately; align all new risk exclusively with the prevailing short momentum.",
+    "oi_snapshot": {
+      "BTC": 1907160851.6066153,
+      "ETH": 1071542233.9422799,
+      "SOL": 249674796.44580016,
+      "HYPE": 1074469530.2050903,
+      "SUI": 12254976.043464
+    }
+  },
+  {
     "date": "2026-12-10",
     "file": "2026-12-10.md",
     "headline": "Extreme Fear and Macro Outflows Dictate Defensive Posture as Longs Face Heavy Signal Disagreements",
