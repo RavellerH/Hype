@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-12",
+    "file": "2026-12-12.md",
+    "headline": "BTC Accumulation and ETH Markup Offer Long Entries Amid Extreme Fear and Conflicted Altcoin Flows",
+    "market_analysis": "The macro regime sits at a moderate bull score of 5/10, where high alt breadth (73%) contrasts sharply with a headline Fear & Greed index reading of 7. For BTC, the technical accumulation phase and strong bullish money flow (CVD expanding alongside a 15.3% OI increase) agree on underlying demand, even though elevated funding (11% APR) signals short-term long crowding and creates a minor conflict. ETH presents a cleaner setup with a MARKUP phase, strong bullish money flow, and low uncrowded funding (4.6% APR), bringing phase, flow, and funding into solid alignment. Conversely, SUI highlights a clear signal conflict where a technical accumulation phase and rising OI (+6%) clash directly with negative CVD selling, unmasking a suspect pump driven by short liquidations rather than organic spot demand. Across the board, high-conviction multi-signal agreement is entirely absent today, making selective execution mandatory. Traders must separate real demand-backed rallies like ETH from leverage-led squeezing behavior in coins like SUI while navigating the broader psychological drag of extreme fear.",
+    "sentiment_summary": "The extreme fear reading of 7 sits in direct divergence with the healthy 73% alt breadth and overall bull regime score, creating a classic sentiment-versus-price conflict. Funding-based crowding remains muted across all tracked coins with zero assets crowded long or short, indicating that speculative froth is remarkably low despite the broader market's extreme anxiety. This absence of funding crowding gives underlying bullish setups room to breathe without immediate liquidation risk from over-leveraged cohorts. Ultimately, market sentiment is lagging the structural health shown in alt breadth and money flows.",
+    "money_flow_summary": "BTC and ETH both exhibit strong bullish money flows characterized by rising prices, expanding open interest, and net positive CVD buying that confirms real structural demand and continuation potential. SUI demonstrates a suspect pump where price rises and open interest expands by 6.0% while CVD remains deeply negative with active selling, signaling that the move is purely a leverage-driven short squeeze rather than true accumulation. Tracking these CVD and OI divergences successfully prevents capital deployment into fakeouts while validating organic positioning in high-flow assets.",
+    "consensus_summary": "There are zero high-conviction assets today with all three directional signals in absolute agreement. BTC, ETH, SOL, HYPE, and SUI are all currently conflicted with 2 or fewer signals aligned, demanding cautious position sizing and strict invalidation levels. Consequently, traders should focus solely on the cleanest partial alignments while sitting out heavily conflicted or low-consensus tickers.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "Technical phase (accumulation) and strong bullish money flow (rising CVD and +15.3% OI) agree on structural demand, overriding the minor conflict from elevated 11% APR funding. PnL remains flat at $-1.62 with a healthy liquidation cushion over 50% away from mark."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "ETH",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "Phase (markup) and strong bullish money flow agree with low, uncrowded 4.6% funding to offer a clean 4.98 R:R long setup. Two of three core signals align cleanly despite broader market fear."
+      },
+      {
+        "coin": "SUI",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "Phase and funding offer little support while money flow actively conflicts via negative CVD selling during an OI expansion, marking it as a suspect squeeze."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 5,
+    "regime_note": "A macro regime score of 5/10 with 65% confidence indicates a balanced bull environment where broad altcoin participation cushions downside risk. Sizing should remain moderate given the extreme fear reading and lack of total signal consensus across the board.",
+    "risks": [
+      "Extreme fear index of 7 could trigger sudden macro-driven volatility spikes regardless of individual coin technical structures.",
+      "Elevated 11% APR funding on BTC creates a short-term long crowding risk that could spark a leverage flush.",
+      "SUI and other conflicted coins risk severe mean reversion if short squeeze momentum exhausts without organic CVD support."
+    ],
+    "confidence": "medium",
+    "takeaway": "Prioritize assets showing verified money-flow accumulation over leverage-driven squeezes while respecting strict risk parameters in a fearful macro climate.",
+    "oi_snapshot": {
+      "BTC": 2199137452.75401,
+      "ETH": 1127224306.3015199,
+      "SOL": 269639163.96186006,
+      "HYPE": 1111758172.6479018,
+      "SUI": 12996388.231788002
+    }
+  },
+  {
     "date": "2026-12-11",
     "file": "2026-12-11.md",
     "headline": "Severe Macro Outflows and Unanimous Markdown Phases Drive High-Conviction Short Alignment",
