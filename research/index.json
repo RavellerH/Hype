@@ -1,5 +1,26 @@
 [
   {
+    "week": "2026-W50",
+    "file": "2026-W50.md",
+    "week_start": "2026-12-06",
+    "week_end": "2026-12-13",
+    "title": "Hyperliquid Weekly Research Report: Resilient HYPE Price Action Amid Persistent Macro Extreme Fear and Muted Funding",
+    "summary": "Throughout the week, HYPE demonstrated notable price resilience, trading in a tight range between $58.98 and $63.83 despite operating against a backdrop of severe macro pessimism with the Fear & Greed Index lingering between 5 and 8. Perpetual funding rates remained compressed and neutral across the board (mostly anchored around +0.0013% or lower), reflecting a complete absence of aggressive leveraged speculation. Meanwhile, HyperEVM TVL held remarkably firm between $2.12B and $2.21B, providing a steady fundamental floor that contrasted with choppy derivatives sentiment. Open interest remained elevated near the $1.1B mark, frequently matching or rivaling Ethereum's open interest scale.",
+    "market_structure": "Market structure evolved through minor, choppy swings without establishing a strong directional trend, moving from consolidation around $59.90 on Dec 6, spiking to $62.43 on Dec 7, retreating to $59.70 on Dec 8, and ultimately closing the week around $60.80. Funding rates remained remarkably flat and complacent across all days, hovering near +0.0013% and dropping as low as +0.0001% on Dec 12, signaling a persistent lack of leveraged long aggression despite intermittent price gains. A notable shift occurred on Dec 11 when HYPE dropped 7.56% to $58.98, yet open interest stubbornly stayed near $1.09B, showing that leveraged positions failed to flush out during the sell-off. By Dec 13, funding ticked back to +0.0013% while price recovered to $60.80, though negative BTC funding (-0.0020%) introduced cross-asset defensive warnings.",
+    "onchain_trends": "On-chain fundamentals showed remarkable stability, with HyperEVM TVL fluctuating in a tight range between $2.12B (Dec 11) and a peak of $2.21B (Dec 10), underscoring consistent capital retention. Perpetual trading volumes experienced a gradual contraction over the week, starting strong at $11.15B on Dec 6 and tapering down to $2.64B by Dec 13, indicating waning intraday churning as the week progressed. Open interest remained remarkably sticky, holding between $1.09B and $1.18B throughout the entire week, frequently matching ETH's open interest figures despite HYPE's smaller overall market footprint.",
+    "risks": [
+      "Extreme macro fear persisted all week with the Fear & Greed Index registering between 5 and 8 (notably hitting lows of 5 on Dec 9, 10, and 11), creating constant systemic contagion risk.",
+      "HYPE open interest remained stubbornly elevated near $1.1B to $1.18B while matching ETH's OI scale, leaving the token heavily exposed to cascading liquidation risks if support levels fail (noted across Dec 6, 8, 10, and 13).",
+      "Compressed, near-zero funding rates (+0.0001% on Dec 12; general +0.0013% baseline) during price advances indicate fragile long conviction and vulnerability to sudden liquidations, compounded by negative BTC funding (-0.0020%) appearing by Dec 13."
+    ],
+    "opportunities": [
+      "HyperEVM TVL demonstrated strong structural durability, holding between $2.12B and $2.21B all week to provide a solid fundamental valuation floor.",
+      "Neutral and uncrowded funding rates coupled with deep perp volumes offer clean execution conditions for delta-neutral, range-bound, or tactical positioning around the $60 support zone."
+    ],
+    "confidence": "medium",
+    "outlook": "The market read remains noisy and range-bound, characterized by a persistent divergence between fearful macroeconomic sentiment and resilient on-chain TVL. Until funding rates break out of their compressed baseline or open interest significantly flushes, HYPE is likely to continue consolidating within its established range."
+  },
+  {
     "week": "2026-W49",
     "file": "2026-W49.md",
     "week_start": "2026-11-29",
