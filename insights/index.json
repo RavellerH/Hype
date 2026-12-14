@@ -1,5 +1,58 @@
 [
   {
+    "date": "2026-12-14",
+    "file": "2026-12-14.md",
+    "headline": "Macro WAIT regime meets extreme fear as BTC long struggles against markdown structure and HYPE displays squeeze characteristics",
+    "market_analysis": "The macro environment is characterized by extreme fear (score 6) and broad altcoin weakness (35% breadth, -4.1% 24h market cap), creating a hostile backdrop for risk assets. BTC remains trapped in a MARKDOWN phase with bearish structural alignment below key EMAs, directly conflicting with the trader's open long position. Meanwhile, HYPE shows strong technical markup characteristics with positive funding (-11.6% APR), but its money flow reveals a suspect pump driven by short covering and seller CVD divergence rather than organic demand. ETH presents a clean short setup in a MARKDOWN phase, though neutral money flow tempers conviction. SOL exhibits conflicting signals with a distribution phase clashing against spot-driven buying and neutral funding. Overall, the structural downtrends across major tokens clash with isolated squeeze dynamics, mandating extreme caution and tight risk parameters.",
+    "sentiment_summary": "The Fear & Greed index sits at a deep 6 (Extreme Fear), which historically marks a potential buy zone, yet this sentiment conflicts sharply with the ongoing market-wide bearish technical structure (-4.1% MCap 24h). Funding crowding is largely absent except for HYPE, which is crowded short, aligning with its negative funding rate. Aggregate alt breadth at 35% confirms that extreme fear is accompanied by real capital outflows rather than just complacent sentiment. This creates a divergence where headline fear suggests contrarian opportunity, but price action and money flows refuse to confirm a bottom.",
+    "money_flow_summary": "Money flow reads across the board show a lack of clean, organic institutional participation. BTC exhibits neutral flows with mixed CVD and minor OI expansion, offering no clear directional edge. HYPE shows a classic suspect pump profile where price rises alongside rising open interest while cumulative volume delta points to heavy selling, indicating a short squeeze rather than genuine accumulation. ETH also displays neutral flows despite its markdown phase, while SOL shows spot-driven buying with flat open interest as shorts likely cover into the move. None of the tracked coins show high-conviction, broad-based organic accumulation.",
+    "consensus_summary": "There are zero high-conviction coins today with all three directional signals agreeing, reflecting a highly fragmented and treacherous market. SOL and SUI are explicitly flagged as conflicted with 1 or fewer signals aligned, making them clear candidates to sit out. HYPE, BTC, and ETH show mixed 2/3 signal agreement where technical phases and funding or flow elements diverge. Given the macro WAIT regime and low consensus, the book should be heavily trimmed or held flat where possible.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "trim",
+        "reason": "The technical phase is firmly in MARKDOWN below all major EMAs, conflicting directly with the open long position and generating a bearish 2/3 signal agreement. Although funding is a favorable tailwind, the negative momentum and markdown structure outweigh the carry, warranting risk reduction."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "ETH",
+        "direction": "SHORT",
+        "conviction": "medium",
+        "rationale": "ETH aligns with the broader market weakness sitting in a MARKDOWN phase below key EMAs and 2/3 signal agreement. The setup offers an attractive 4.88 R:R, though neutral money flow keeps conviction at medium rather than high."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "While HYPE boasts a perfect 6/6 bull technical consensus and negative funding favoring longs, the money flow is a suspect pump driven by short squeezes rather than organic demand. Low conviction due to CVD selling divergence during price upside."
+      },
+      {
+        "coin": "SOL",
+        "direction": "SHORT",
+        "conviction": "low",
+        "rationale": "SOL shows a distribution phase and bearish structure, but spot-driven buying and neutral funding create a 1/3 signal conflict. The conflicting data makes this setup low conviction and a candidate to skip."
+      }
+    ],
+    "regime_verdict": "WAIT",
+    "regime_score": 1,
+    "regime_note": "The macro regime score of 1/10 with a WAIT instruction and 45% confidence dictates a strictly defensive posture. Sizing must be minimized or kept entirely off the table given falling market capitalization and weak alt breadth.",
+    "risks": [
+      "Extreme fear index of 6 combined with falling 24h market capitalization points to persistent capital outflows.",
+      "HYPE long setup is vulnerable to a sharp reversal if the short squeeze exhausts against net-selling CVD.",
+      "Open BTC long position opposes the dominant MARKDOWN technical structure, exposing the book to trend continuation downside."
+    ],
+    "confidence": "medium",
+    "takeaway": "Respect the macro WAIT regime and extreme fear divergence by trimming vulnerable longs and avoiding low-consensus setups.",
+    "oi_snapshot": {
+      "BTC": 2137867426.10484,
+      "ETH": 1132655917.9007998,
+      "SOL": 262472845.55329996,
+      "HYPE": 1152324560.5555212,
+      "SUI": 12843422.120249998
+    }
+  },
+  {
     "date": "2026-12-13",
     "file": "2026-12-13.md",
     "headline": "Severe Divergences Rule the Board as Extreme Fear Collides with Mixed Flow and Conflicted Technicals",
