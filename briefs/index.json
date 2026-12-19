@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-19",
+    "file": "2026-12-19.md",
+    "headline": "HYPE Gains 5.97% to $66.52 Amid Uniformly Flat Funding and Extreme Macro Fear",
+    "market_analysis": "HYPE advanced 5.97% over the 24-hour period to reach $66.52, supported by a 24-hour total perp volume of $5.99B and an open interest of $1.23B. Notably, HYPE's 8h funding rate of +0.0013% matches the exact figures recorded across BTC, ETH, SOL, and SUI (+0.0013%), pointing to a synchronized market-wide baseline rather than asset-specific positioning. This uniform funding rate sitting alongside an Extreme Fear index reading of 12 highlights a notable divergence between macro sentiment and spot price appreciation. Furthermore, HYPE's open interest of $1.23B stands out as nearly matching ETH's $1.22B open interest, indicating substantial capital concentration in HYPE relative to major layer-1 assets despite the broader fear-driven environment.",
+    "risks": [
+      "Macro sentiment remains severely depressed with the Fear & Greed Index at 12 (Extreme Fear), creating downside vulnerability if broader market pressure overwhelms HYPE's spot momentum.",
+      "Open interest in HYPE sits at $1.23B—virtually identical to ETH's $1.22B—suggesting crowded leverage relative to the asset's overall market capitalization.",
+      "The uniform +0.0013% funding rate across all tracked assets indicates a lack of differentiated derivative positioning, leaving the market sensitive to sudden systemic liquidations."
+    ],
+    "opportunities": [
+      "HyperEVM TVL stands firm at $2.28B, providing a strong underlying fundamental base that supports the $5.99B 24-hour perp volume.",
+      "HYPE demonstrated relative strength with a 5.97% price increase to $66.52 despite operating within an extreme macro fear regime."
+    ],
+    "news_summary": "The available data is strictly limited to quantitative market metrics, with no external news headlines provided in the context. Consequently, it is not possible to synthesize news sentiment or evaluate whether external reporting conflicts with the observed price and funding data.",
+    "confidence": "medium",
+    "takeaway": "HYPE gained 5.97% to $66.52 alongside robust volume and a $1.23B open interest, though uniform funding rates across major assets signal a lack of idiosyncratic derivative positioning amidst extreme macro fear."
+  },
+  {
     "date": "2026-12-18",
     "file": "2026-12-18.md",
     "headline": "HYPE Drops 5.46% to $62.78 Amid Extreme Fear, Diverging",
@@ -2094,24 +2112,5 @@
     "news_summary": "The market's prevailing sentiment is characterized by 'Fear,' with the Fear & Greed Index registering at 30. This aligns with the observed 1.94% decline in the HYPE token's price, suggesting broader market caution is impacting specific asset performance. However, this fearful sentiment does not appear to translate into a strong bearish conviction in the perpetuals market, as evidenced by positive, albeit low, 8-hour funding rates across BTC, ETH, SOL, and HYPE. This divergence indicates that while spot assets are facing headwinds, perpetual traders are not aggressively shorting or are maintaining a slight long bias, suggesting a nuanced market outlook.",
     "confidence": "medium",
     "takeaway": "The HYPE token is experiencing a short-term price retreat within a generally fearful market environment. However, the platform's robust TVL and continued positive, though modest, funding rates across its perpetual markets suggest that underlying platform activity and derivatives sentiment are not strongly bearish."
-  },
-  {
-    "date": "2026-08-09",
-    "file": "2026-08-09.md",
-    "headline": "HYPE Shows Relative Strength Amidst General Market Caution; Funding and OI Suggest Sustained Interest",
-    "market_analysis": "HYPE recorded a modest 1.87% price increase, closing at $55.13. This upward movement was accompanied by a slightly positive 8-hour funding rate of +0.0012%, indicating mild long-side interest that aligns with the price action without suggesting an overheated market. Open Interest for HYPE stands at a substantial 1.21B, demonstrating significant market positioning and liquidity for the asset. Total Hyperliquid perp volume across all assets for the past 24 hours was 1.04B, suggesting active trading participation, with HYPE's OI alone representing a significant portion of this activity. This combination of price appreciation, positive funding, and high OI points to sustained, albeit not aggressive, demand for HYPE, with no evident contradictions in the on-chain data provided.",
-    "risks": [
-      "The broader market sentiment, as indicated by a Fear & Greed Index of 31 ('Fear'), suggests underlying caution that could cap HYPE's upside or trigger broader market downturns irrespective of individual asset performance.",
-      "HYPE's Open Interest of 1.21B, while reflecting strong market engagement, also represents a considerable aggregate position that could contribute to heightened volatility if there's a rapid shift in sentiment or a large unwinding of positions.",
-      "The modest funding rate for HYPE (+0.0012%), while positive, may suggest a lack of aggressive conviction from market participants, making the recent price increase potentially susceptible to reversals if supportive catalysts do not emerge."
-    ],
-    "opportunities": [
-      "HYPE's positive price performance of +1.87% in an environment where the broader market Fear & Greed Index is in 'Fear' (31) suggests relative strength and potential idiosyncratic demand for the asset.",
-      "The HyperEVM TVL maintaining a robust 1.22B indicates ongoing growth and utility within the Hyperliquid ecosystem, which could serve as a fundamental driver for HYPE's value proposition.",
-      "The substantial Open Interest for HYPE at 1.21B highlights deep market liquidity and consistent participant interest, which can attract further capital and trading activity."
-    ],
-    "news_summary": "No specific news catalysts were provided in the context for this period. However, the general market sentiment, as reflected by a Fear & Greed Index of 31, indicates a prevailing 'Fear' outlook across the cryptocurrency landscape. Interestingly, HYPE's modest price appreciation of +1.87% runs counter to this overall cautious sentiment, suggesting that asset-specific dynamics or internal ecosystem developments may be influencing its performance independently of broader market fear.",
-    "confidence": "high",
-    "takeaway": "HYPE demonstrated resilience with a modest price gain and stable funding amidst a cautious market, supported by significant open interest and a growing ecosystem TVL."
   }
 ]
