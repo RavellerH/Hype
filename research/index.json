@@ -1,5 +1,26 @@
 [
   {
+    "week": "2026-W51",
+    "file": "2026-W51.md",
+    "week_start": "2026-12-13",
+    "week_end": "2026-12-20",
+    "title": "Hyperliquid Weekly Research Report: Dec 13–20, 2026",
+    "summary": "Throughout the week, HYPE demonstrated localized price resilience and spot appreciation amidst persistent macro 'Extreme Fear' ranging from indices of 7 to 13. However, market structure was consistently characterized by a stagnant, uniform 8-hour funding rate of +0.0013% across major assets, signaling a lack of asset-specific derivative conviction. Open interest remained heavily concentrated, matching or exceeding major layer-1 assets like ETH while ecosystem TVL held firmly above $2.19B.",
+    "market_structure": "Price action evolved from an initial steady range around $60.80 on Dec 13 through a peak of $66.52 on Dec 19 before pulling back to $65.65 on Dec 20. Across this entire trajectory, the 8-hour funding rate remained locked at an identical +0.0013%, mirroring BTC, ETH, SOL, and SUI, which indicates a complete absence of differentiated derivative positioning. Open interest expanded from $1.12B on Dec 13 to peak at $1.23B on Dec 17 through Dec 20, maintaining parity with or exceeding ETH open interest despite the broader market's extreme fear regime. This static funding dynamic combined with fluctuating price action—including a 5.46% drop on Dec 18 and a 5.97% gain on Dec 19—points to suppressed derivatives activity and a market caught in a holding pattern rather than aggressive liquidation cascades.",
+    "onchain_trends": "HyperEVM TVL provided a stable foundation, hovering between $2.19B on Dec 13 and peaking at $2.28B on Dec 17 before settling at $2.24B by Dec 20. Perpetual volume saw significant surges mid-week, scaling up to $7.24B on Dec 15 and $6.53B on Dec 17, before contracting back toward $2.94B by Dec 20. Open interest cemented a high baseline around $1.23B in the latter half of the week, displaying elevated capital concentration relative to the asset's market footprint.",
+    "risks": [
+      "Macro sentiment remained deeply entrenched in Extreme Fear with the Fear & Greed Index ranging from 7 (Dec 13) to 13 (Dec 20), creating continuous vulnerability to systemic liquidity contractions.",
+      "HYPE open interest reached $1.23B by late week, matching or exceeding ETH open interest ($1.17B on Dec 20), exposing the asset to crowded and disproportionate leverage risks.",
+      "Uniform +0.0013% funding rates across HYPE and major baseline assets (BTC, ETH, SOL) throughout the week indicated a total lack of organic derivative differentiation, leaving the market sensitive to indiscriminate sweeps."
+    ],
+    "opportunities": [
+      "HyperEVM TVL holding firm between $2.19B and $2.28B provided a resilient fundamental valuation floor throughout the week's price volatility.",
+      "Mild, unextended funding rates (+0.0013%) during periods of spot strength prevented excessive long leverage accumulation, dampening the immediate risk of a severe long squeeze."
+    ],
+    "confidence": "medium",
+    "outlook": "The persistent divergence between spot price resilience and depressed macro sentiment suggests HYPE will likely remain range-bound in the near term. Without idiosyncratic shifts in funding rates or open interest expansion independent of major layer-1 assets, the market remains dependent on broader systemic liquidity trends."
+  },
+  {
     "week": "2026-W50",
     "file": "2026-W50.md",
     "week_start": "2026-12-06",
