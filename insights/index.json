@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-20",
+    "file": "2026-12-20.md",
+    "headline": "Extreme fear macro backdrop meets aggressive distribution across BTC, forcing an immediate exit of long exposure.",
+    "market_analysis": "The macro regime sits at a defensive 1/10 score, dominated by extreme fear at 13 and declining alt breadth, directly conflicting with historical buy-zone optimism. On BTC, all three structural pillars—technical distribution phase, strong bear money flow with falling OI and negative CVD, and elevated 10.7% APR long crowding—are in complete alignment to the downside. This creates a high-conviction bearish setup where current open long exposure faces imminent continuation risk. SUI mirrors this multi-signal bearish consensus, confirming broad structural weakness. Conversely, HYPE remains heavily conflicted with fewer than half of its directional signals aligned, necessitating caution. Given that price action has broken below key EMAs with expanding bearish MACD momentum on BTC, holding the open long contradicts every available quantitative signal.",
+    "sentiment_summary": "The Fear & Greed Index reads 13, signaling extreme fear, which historically offers a macro buy zone. However, funding-based crowding shows no extreme positioning across tracked coins, and alt breadth sits weak at 26%. This creates a sharp conflict between headline sentiment indicators and the active price action, which displays aggressive institutional and retail selling rather than accumulation. Without supportive money flows, the extreme fear reading fails to serve as a reliable reversal trigger today.",
+    "money_flow_summary": "BTC demonstrates clear real supply pressure characterized by falling price (-1.51%), downward-sloping CVD indicating active selling, and a 2.3% drop in open interest that confirms longs are actively liquidating rather than averaging down. This points to true distribution rather than a temporary leverage squeeze. The absence of crowded funding extremes across the broader asset list suggests market participants are reducing overall risk rather than fighting the prevailing downward trend.",
+    "consensus_summary": "BTC and SUI represent high-conviction bearish setups where all primary technical, flow, and funding indicators are fully aligned to the downside. HYPE remains conflicted with 1 or fewer signals agreeing, making it an uninvestable asset under current conditions. As a result, the book should entirely avoid new long exposure and aggressively prune counter-trend positions.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "close",
+        "reason": "Technical distribution, strong bear money flow with falling OI and CVD, and elevated long crowding fully agree on downside continuation. Holding the open long directly contradicts a 3/3 bearish signal agreement."
+      }
+    ],
+    "new_setups": [],
+    "regime_verdict": "WAIT",
+    "regime_score": 1,
+    "regime_note": "The macro regime score of 1/10 with 45% confidence signals extreme defensive posture and capital preservation. Sizing should be reduced to zero for longs until breadth recovers and money flows turn positive.",
+    "risks": [
+      "Macro extreme fear index (13) could trigger unexpected counter-trend squeeze despite bearish technicals",
+      "BTC sitting above the 200 EMA leaves room for long-term structural support tests",
+      "Low alt breadth (26%) creates high systemic correlation risk across all open book assets"
+    ],
+    "confidence": "high",
+    "takeaway": "Close",
+    "oi_snapshot": {
+      "BTC": 2171788507.890604,
+      "ETH": 1152189287.4646006,
+      "SOL": 275504050.2942,
+      "HYPE": 1234246686.1886704,
+      "SUI": 12607793.302608
+    }
+  },
+  {
     "date": "2026-12-19",
     "file": "2026-12-19.md",
     "headline": "Extreme Fear Diverges From Bullish Markup Phases Amid Leveraged and Squeezed Flow Reads",
@@ -5750,53 +5784,6 @@
       "SOL": 292279234.32048,
       "HYPE": 1203945786.953308,
       "SUI": 24719434.117140003
-    }
-  },
-  {
-    "date": "2026-08-06",
-    "file": "2026-08-06.md",
-    "headline": "Conflicting Money Flow on BTC, Bearish Technicals on Alts Amidst 'WAIT' Macro Regime",
-    "market_analysis": "The overarching macro regime is 'WAIT' (score 1/10), signaling a period for reduced sizing and high-conviction plays only. BTC, currently held short, presents a significant conflict: while technicals indicate Distribution and funding is favorable for shorts (elevated longs crowding), money flow shows a clear Bull Divergence (price down with CVD buying and decreasing OI), suggesting hidden accumulation. This divergence in demand is a strong counter-signal to the short position. For potential new setups, SOL and SUI both exhibit strong MARKDOWN technical phases. However, SOL's money flow and funding are neutral, leading to a low conviction setup. SUI shows better alignment, with its MARKDOWN phase supported by elevated funding (longs crowding), though its money flow remains neutral. The lack of unanimous signal agreement across all tracked coins reinforces the 'WAIT' macro stance, urging caution and selective engagement.",
-    "sentiment_summary": "The Fear & Greed Index at 25 (Extreme Fear) places us in an opportunistic zone, which can sometimes precede reversals, but currently lacks confirming bullish price action or money flow. There is no significant funding-based crowding across any tracked coins, which removes a key contrarian signal but also suggests the market isn't excessively leveraged in one direction. Overall, sentiment is fearful but not overly crowded, which aligns with a 'WAIT' macro regime rather than signaling an immediate actionable trend.",
-    "money_flow_summary": "BTC shows a distinct Bull Divergence in its money flow, with price declining while CVD indicates buying and Open Interest decreases. This suggests quiet accumulation by real buyers, challenging the prevailing bearish technicals and potentially setting the stage for a reversal. In contrast, both SOL and SUI display Neutral money flow readings, where price action, CVD, and Open Interest signals are mixed or inconclusive. For these altcoins, there is no clear evidence of genuine demand or supply dominating, nor any signs of leverage-driven squeezes or quiet accumulation/distribution.",
-    "consensus_summary": "Today, there are no high-conviction setups where all three directional signals (technical phase, money flow, funding) align. BTC presents a critical conflict between its bearish technicals/funding and a strong bull divergence in money flow. Both SOL and SUI are low-to-medium conviction due to neutral money flow, despite strong bearish technicals and, in SUI's case, supportive funding.",
-    "position_actions": [
-      {
-        "coin": "BTC",
-        "action": "trim",
-        "reason": "The strong Bull Divergence in money flow (CVD buying despite price decline) directly conflicts with the existing short position and its bearish technical phase. While funding is favorable, this demand-side conflict, combined with a 'WAIT' macro regime, warrants reducing exposure to mitigate risk of an upside reversal."
-      }
-    ],
-    "new_setups": [
-      {
-        "coin": "SOL",
-        "direction": "SHORT",
-        "conviction": "low",
-        "rationale": "SOL exhibits a strong MARKDOWN technical phase, aligning with a short bias. However, money flow is neutral, providing no confirmation for the technicals, and funding is uncrowded. This lack of agreement from flow and funding makes it a low-conviction setup, especially in a 'WAIT' regime."
-      },
-      {
-        "coin": "SUI",
-        "direction": "SHORT",
-        "conviction": "medium",
-        "rationale": "SUI is in a MARKDOWN phase with strong bearish technicals. Critically, elevated funding (longs crowding) supports a short bias. The primary limiting factor is neutral money flow, which prevents it from being a high-conviction trade, but the technicals and funding alignment are noteworthy."
-      }
-    ],
-    "regime_verdict": "WAIT",
-    "regime_score": 1,
-    "regime_note": "The 'WAIT' macro regime (score 1/10) dictates a highly cautious and defensive posture. This implies reduced sizing for all positions, prioritizing capital preservation, and demanding exceptionally clear signal confluence before initiating new trades or adding to existing ones.",
-    "risks": [
-      "BTC's Bull Divergence on money flow could lead to an unexpected upside reversal, invalidating the existing short position.",
-      "The 'WAIT' macro regime indicates high uncertainty, potentially leading to choppy price action and poor follow-through on technical setups.",
-      "Low conviction setups (SOL, SUI) carry a higher inherent risk of failure due to conflicting or neutral confirming signals."
-    ],
-    "confidence": "medium",
-    "takeaway": "Maintain a defensive stance today, prioritizing risk reduction and capital preservation over aggressive positioning, given the conflicting signals and 'WAIT' macro regime.",
-    "oi_snapshot": {
-      "BTC": 2249480925.1195135,
-      "ETH": 1871043590.2644403,
-      "SOL": 296145060.87279993,
-      "HYPE": 1214456638.8694994,
-      "SUI": 23409629.155352004
     }
   }
 ]
