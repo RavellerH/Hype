@@ -1,5 +1,23 @@
 [
   {
+    "date": "2026-12-22",
+    "file": "2026-12-22.md",
+    "headline": "HYPE Drops 4.27% to $64.12 Amid Extreme Fear as Open Interest Reaches 1.23B",
+    "market_analysis": "HYPE declined 4.27% over the past 24 hours to settle at $64.12, accompanied by a total perpetual volume of $4.44B and an open interest of 1.23B. Despite the downward price action, the 8-hour funding rate for HYPE remains positive at +0.0013%, matching the baseline funding observed across major assets like BTC and SOL. This positive funding rate during a notable price drop suggests that long positions are still willing to pay a premium, creating a potential divergence between spot sentiment and perpetual positioning. Meanwhile, HyperEVM TVL stands firm at $2.24B, though broader market psychology remains severely depressed as the Fear & Greed Index prints a deeply pessimistic 12.",
+    "risks": [
+      "Extreme Fear market sentiment (index at 12) could accelerate liquidation cascades if HYPE open interest at 1.23B faces further downside pressure.",
+      "Positive 8-hour funding rates (+0.0013%) during a 4.27% price correction indicate overextended long positioning that is vulnerable to a squeeze.",
+      "Broad perp volume of $4.44B combined with negative price action signals persistent selling pressure across the platform."
+    ],
+    "opportunities": [
+      "HyperEVM TVL holding at $2.24B demonstrates resilient underlying protocol utility despite macro and price headwinds.",
+      "The alignment of HYPE funding (+0.0013%) with major assets like BTC and SOL suggests systemic rather than asset-specific structural liquidation risks."
+    ],
+    "news_summary": "The available data lacks qualitative headlines or news text, precluding a traditional news sentiment synthesis. However, the macroeconomic and platform-level indicators—such as the extreme fear reading of 12 and robust $2.24B HyperEVM TVL—provide a clear structural picture. Without external news to conflict or align with, the market's direction is dictated entirely by positioning metrics, where the persistence of positive funding rates during a price decline highlights a disconnect between derivatives traders and prevailing spot weakness.",
+    "confidence": "medium",
+    "takeaway": "HYPE's price correction to $64.12 alongside positive funding and heavy open interest points to persistent long exposure under extreme market fear. Monitoring whether funding flips negative will be crucial to assessing capitulation risk."
+  },
+  {
     "date": "2026-12-21",
     "file": "2026-12-21.md",
     "headline": "HYPE Gains 1.41% to $67.06 Amid Extreme Fear and Muted Funding Rates",
@@ -2093,23 +2111,5 @@
     "news_summary": "No specific news headlines were provided in the context. However, the HyperEVM TVL stands at 1.23B, suggesting continued activity and value locked within the platform's ecosystem. The broader market sentiment, as indicated by a Fear & Greed Index of 29 (Fear), presents a notable contrast with HYPE's positive price action. This divergence implies HYPE might be acting independently of general market apprehension or benefiting from specific internal dynamics not fully reflected by broader sentiment indicators.",
     "confidence": "medium",
     "takeaway": "HYPE recorded positive price action with notable open interest but minimal funding, suggesting a measured advance that contrasts with prevailing market fear and indicates a potentially robust, if not aggressively leveraged, market dynamic."
-  },
-  {
-    "date": "2026-08-12",
-    "file": "2026-08-12.md",
-    "headline": "HYPE Price Dips Amidst Positive Funding and Overall Market Fear",
-    "market_analysis": "HYPE's price declined by 1.81% over the past 24 hours, settling at $54.39. Concurrently, the 8-hour funding rate for HYPE remained positive at +0.0013%, a rate mirrored by BTC, ETH, and SUI, suggesting that despite the downward price movement, perpetual futures traders held a net long position or anticipated recovery. HYPE's Open Interest stood at $1.17 billion, positioning it significantly below BTC's $2.53 billion and ETH's $1.55 billion, but notably above SOL's $382.8 million and SUI's $26.0 million. The total Hyperliquid perpetual volume for the last 24 hours reached $2.52 billion, indicating active trading across the platform, though specific HYPE contract volume is not detailed. The divergence between HYPE's falling price and its positive funding rate is a key observation, potentially indicating a disconnect between spot market selling pressure and futures market positioning.",
-    "risks": [
-      "The broader market sentiment, reflected by a Fear & Greed Index of 27 (indicating 'Fear'), suggests a prevailing bearish outlook that could exert further downward pressure on asset prices, including HYPE.",
-      "The decline in HYPE's price by 1.81% despite positive funding rates indicates underlying selling pressure, which could intensify if long positions in the futures market are forced to liquidate, potentially leading to further price depreciation.",
-      "While HyperEVM TVL stands at $1.20 billion, its stability or trend cannot be assessed without historical data, making it a point of potential unknown risk if significant capital outflow were to occur."
-    ],
-    "opportunities": [
-      "The persistent positive funding rate for HYPE, alongside major assets like BTC and ETH, could signal an underlying conviction among perpetual traders that current price levels are attractive for long positions, potentially indicating a belief in future recovery.",
-      "A 'Fear' market sentiment (Fear & Greed Index at 27) can sometimes precede market bottoms, presenting potential entry points for investors with a contrarian view, although the available data does not confirm an imminent reversal."
-    ],
-    "news_summary": "The provided context does not include specific news headlines or events. Therefore, a synthesis of news sentiment related to Hyperliquid or the broader market is not possible based solely on the given data. The analysis relies strictly on quantitative market metrics.",
-    "confidence": "high",
-    "takeaway": "HYPE's price experienced a modest decline while its funding rate remained positive, a situation occurring within a broader market characterized by 'Fear'. This divergence suggests a complex interplay between spot selling pressure and futures market participant positioning."
   }
 ]
