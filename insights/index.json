@@ -1,5 +1,64 @@
 [
   {
+    "date": "2026-12-25",
+    "file": "2026-12-25.md",
+    "headline": "Broad MARKUP Phase with Strong Buy Flow on SUI and ETH, While HYPE Shows Suspect Short-Squeeze Divergence",
+    "market_analysis": "The market operates under a bullish macro regime score of 4/10 alongside an alt breadth of 83%, confirming a healthy risk-on environment despite an extreme Fear & Greed reading of 15. SUI stands out as the highest-conviction setup, showing absolute signal agreement across technicals (8/8 bull consensus in MARKUP), strong bullish money flow with expanding open interest, and negative funding (-4.2% APR) that heavily favors longs. ETH also shows strong alignment with MARKUP structure, rising open interest, and low uncrowded funding at 4.5% APR. Conversely, HYPE exhibits a stark internal conflict where its technical MARKUP phase is contradicted by suspect money flow featuring declining CVD alongside rising open interest, pointing to a leverage-driven short squeeze rather than organic accumulation. BTC and SOL present moderate signals where bullish technical and flow structures conflict with elevated 11.0% APR funding rates, signaling early crowding among longs. Overall, the tape rewards spot and low-leverage exposure in organically backed leaders like SUI and ETH while demanding caution on leveraged longs where funding drag is picking up.",
+    "sentiment_summary": "The Fear & Greed Index prints at 15 (Extreme Fear), creating a sharp divergence against the actual internal market structure where alt breadth sits at 83% and multiple assets are actively printing MARKUP phases. Funding across tracked coins remains generally tame, with no asset currently showing extreme crowding in either direction. This disconnect between extreme retail fear and broad bullish market participation highlights a classic opportunistic accumulation zone where sentiment lags price action. No relevant headlines are present to disrupt this technical divergence, leaving price and flow to dictate direction.",
+    "money_flow_summary": "Money flow metrics show genuine institutional and retail demand in SUI, ETH, and SOL, characterized by rising prices paired with net buying CVD and expanding open interest. This combination confirms that new capital is entering long positions to drive continuation rather than relying on forced liquidations. HYPE diverges significantly by printing a suspect pump where price rises while CVD shows active selling against expanding open interest, confirming a leverage-driven short squeeze rather than organic spot accumulation. BTC maintains steady positive flow dynamics, though its elevated funding rate requires monitoring for potential leverage fatigue.",
+    "consensus_summary": "SUI is the sole coin exhibiting absolute 3/3 signal agreement across phase, money flow, and funding, making it the highest-conviction long of the session. ETH, SOL, and BTC show 2/3 agreement with minor friction from elevated funding rates. HYPE is the most conflicted setup, showing direct contradiction between its bullish technical phase and bearish money flow/funding reads.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "Technical phase is in MARKUP with 8/8 consensus and strong bullish flow, aligning well with the open long position despite elevated funding (11% APR) acting as a slight drag. Liquidation risk is minimal at over 54% away from the mark."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "SUI",
+        "direction": "LONG",
+        "conviction": "high",
+        "rationale": "Perfect 3/3 signal agreement with MARKUP phase, strong buy CVD, expanding OI, and negative funding (-4.2% APR) where shorts pay longs."
+      },
+      {
+        "coin": "ETH",
+        "direction": "LONG",
+        "conviction": "high",
+        "rationale": "Strong bull flow with expanding OI, MARKUP structure, and low uncrowded funding at 4.5% APR supporting an attractive 6.95 R:R setup."
+      },
+      {
+        "coin": "SOL",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "Strong technical and flow momentum in MARKUP, though tempered by an elevated 11.0% APR funding rate indicating early long crowding."
+      },
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "low",
+        "rationale": "Conflicted signals with a suspect pump CVD profile showing selling pressure despite price gains, driven by a short squeeze rather than organic demand."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 4,
+    "regime_note": "The BULL macro regime score of 4/10 with 60% confidence and 83% alt breadth supports standard risk sizing for high-conviction setups. However, extreme fear (15) and localized funding elevations require disciplined stop placement to mitigate volatility risks.",
+    "risks": [
+      "Elevated funding rates at 11% APR on BTC, SOL, and HYPE increase holding costs and risk long liquidation cascades if momentum stalls.",
+      "HYPE's suspect pump money flow profile indicates fragile upside driven by short squeezes rather than sustained accumulation.",
+      "Extreme fear in the broader sentiment index can trigger sudden macro-driven volatility spikes despite strong internal alt breadth."
+    ],
+    "confidence": "high",
+    "takeaway": "Prioritize high-conviction, fully aligned setups like SUI and ETH while avoiding or tightly managing conflicted assets like HYPE where money flow contradicts technical structure.",
+    "oi_snapshot": {
+      "BTC": 2394611026.9164,
+      "ETH": 1052948021.9892199,
+      "SOL": 297180578.6074999,
+      "HYPE": 1340065550.7769606,
+      "SUI": 13377082.516872
+    }
+  },
+  {
     "date": "2026-12-24",
     "file": "2026-12-24.md",
     "headline": "SUI and Spot-Led Altcoins Lead Markup Phase Despite Extreme Fear Macro Divergence",
@@ -5772,34 +5831,6 @@
       "SOL": 383481067.4338001,
       "HYPE": 1187169778.3615005,
       "SUI": 25577764.132200003
-    }
-  },
-  {
-    "date": "2026-08-10",
-    "file": "2026-08-10.md",
-    "headline": "Conflicted Signals Persist Amidst Macro 'WAIT' Regime; BTC Lacks Edge, HYPE & SUI Show Divergences",
-    "market_analysis": "The overall macro regime remains in a 'WAIT' state, signaling caution and a preference for capital preservation. BTC, our only open position, exhibits complete signal neutrality (0/3 directional agreement) across technical phase, money flow, and funding. Its technical read is 'NEUTRAL' with mixed EMA signals and a bearish MACD, yet it remains long-term bullish above the EMA 200, creating internal conflict. Money flow for BTC is also 'NEUTRAL' despite slight CVD selling and falling OI, lacking a clear directional edge, and funding is uncrowded. This widespread neutrality suggests the current BTC short lacks conviction. For new setups, HYPE presents a 'DISTRIBUTION' phase with 'WEAK RALLY' money flow, both aligning for a short, but funding is unfavorable as shorts pay. Conversely, SUI's 'MARKDOWN' phase and high funding favor a short, but a strong 'BULL DIVERGENCE' in money flow, alongside a long-term bullish EMA 200, creates significant conflict and suggests potential accumulation against the downward price action. These conflicting signals, especially the strong money flow divergence on SUI, demand a cautious approach or outright avoidance of new entries.",
-    "sentiment_summary": "The Fear & Greed Index sits at 30, indicating 'Fear,' which can be an opportunistic zone for contrarian buys. However, this 'Fear' doesn't align with clear technical bullish signals across the board, nor does it strongly confirm the bearish biases in our new setups, suggesting market hesitation rather than capitulation. Aggregate funding across tracked coins shows no significant crowding in either direction, further emphasizing a lack of strong conviction from the broader market participants. The absence of specific Hyperliquid-relevant headlines leaves market focus diffused. Overall, while 'Fear' could suggest oversold conditions, the lack of crowding and broad weakness in alt breadth implies a hesitant market rather than one poised for a clear directional move.",
-    "money_flow_summary": "Money flow analysis reveals nuanced dynamics across the coins. BTC is in a 'NEUTRAL' money flow state, where despite some CVD selling and falling OI, no clear directional edge is present, suggesting indecision rather than strong demand or supply. HYPE shows a 'WEAK RALLY' where price increases are driven by net selling CVD and falling OI, indicating a fragile move likely sustained by short covering or minimal buying, not real demand, making it susceptible to reversal. SUI, however, displays a potent 'BULL DIVERGENCE': price is falling, but significant CVD buying and rising OI suggest hidden accumulation by real buyers, directly contradicting the prevailing bearish price action and implying potential for a reversal driven by underlying demand.",
-    "consensus_summary": "Today's analysis reveals no high-conviction setups where all three directional signals (technical phase, money flow, funding) align. BTC, our open short, is particularly conflicted, with zero aligned signals. Both HYPE and SUI new setups also exhibit internal conflicts: HYPE has two bearish signals (phase, flow) against one bullish (funding), while SUI has two bearish (phase, funding) against one strong bullish (money flow). This widespread lack of clear agreement across signals necessitates sizing down or waiting for clearer market direction.",
-    "position_actions": [
-      {
-        "coin": "BTC",
-        "action": "close",
-        "reason": "The BTC short lacks any directional agreement across technical phase, money flow, and funding signals (0/3 aligned). Its technical phase is neutral, money flow is neutral, and funding, while favorable, cannot compensate for"
-      }
-    ],
-    "new_setups": [],
-    "regime_verdict": "WAIT",
-    "regime_score": 1,
-    "risks": [],
-    "confidence": null,
-    "oi_snapshot": {
-      "BTC": 2211932916.9355,
-      "ETH": 1603139650.5127676,
-      "SOL": 389687577.1978,
-      "HYPE": 1182787065.0155003,
-      "SUI": 25672945.91626
     }
   }
 ]
