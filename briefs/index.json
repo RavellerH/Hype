@@ -1,5 +1,24 @@
 [
   {
+    "date": "2026-12-25",
+    "file": "2026-12-25.md",
+    "headline": "HYPE Gains 2.71% to $70.37 Amid Extreme Market Fear and Negligible Funding Rates",
+    "market_analysis": "HYPE advanced 2.71% over the past 24 hours to trade at $70.37, supported by a 24-hour perpetual volume of $4.84B and an open interest of $1.33B. Despite the positive price action, the 8-hour funding rate for HYPE remains exceptionally subdued at +0.0013%, matching the flat funding observed across BTC and SOL while diverging from the negative rates seen on ETH (-0.0002%) and SUI (-0.0008%). This near-zero funding rate alongside a $1.33B open interest indicates that the price increase is not being driven by aggressive leveraged long positioning or a crowded derivative trade. Furthermore, this modest upward drift occurs against a backdrop of extreme macro pessimism, with the Fear & Greed Index sitting at a depressed level of 15.",
+    "risks": [
+      "Extreme market-wide sentiment represented by a Fear & Greed Index of 15, which could trigger sudden macro-driven liquidity contractions.",
+      "A heavy open interest of $1.33B relative to flat +0.0013% funding, exposing the market to rapid deleveraging if price momentum stalls.",
+      "HyperEVM TVL standing at $2.35B, which introduces smart contract and platform-level contagion risks if on-chain activity shifts."
+    ],
+    "opportunities": [
+      "HYPE demonstrates relative price strength, gaining 2.71% to $70.37 while maintaining low +0.0013% funding, avoiding overheated leverage.",
+      "Substantial perp volume of $4.84B confirms robust secondary market liquidity for executing large directional or hedging strategies.",
+      "Divergence between flat derivative funding and steady spot/perp price appreciation suggests organic accumulation rather than a forced squeeze."
+    ],
+    "news_summary": "The provided context lacks external headline data, making it impossible to synthesize specific news sentiment against the current price and funding metrics. However, the quantitative data itself reflects a sharp contradiction: HYPE is appreciating in price by 2.71% despite extreme broader market fear (Fear & Greed Index at 15). Without qualitative news inputs, it remains unclear whether platform-specific catalysts are overriding macro headwinds or if this is simply localized range-bound noise.",
+    "confidence": "medium",
+    "takeaway": "HYPE price appreciation occurs alongside neutral funding rates and extreme macro fear, indicating that current market direction lacks aggressive speculative leverage."
+  },
+  {
     "date": "2026-12-24",
     "file": "2026-12-24.md",
     "headline": "HYPE Gains 3.66% to $68.52 Amid Extreme Fear and Muted Funding Rates",
@@ -2092,23 +2111,5 @@
     "news_summary": "No specific news headlines pertaining to Hyperliquid or HYPE were provided within the given context. The broader market sentiment, as measured by the Fear & Greed Index, registered at 34 (Fear), indicating a generally cautious or pessimistic outlook across the cryptocurrency market. This general market apprehension stands in contrast to HYPE's modest positive price action and funding rate, suggesting HYPE may be exhibiting some relative resilience or independent short-term bullish sentiment despite the overarching cautious macro environment.",
     "confidence": "medium",
     "takeaway": "HYPE demonstrated a modest price increase and sustained positive funding amidst a generally fearful market, while maintaining significant open interest and ecosystem TVL. The prevailing cautious market sentiment suggests that HYPE's ability to sustain its relative strength warrants continued observation."
-  },
-  {
-    "date": "2026-08-15",
-    "file": "2026-08-15.md",
-    "headline": "HYPE Dips 2.05% Amidst Broad Market Fear, Funding Rates Remain Neutral",
-    "market_analysis": "Hyperliquid's native token, HYPE, registered a 2.05% price decline over the past 24 hours, settling at 56.26. This downward movement occurred while HYPE's 8-hour funding rate remained minimally positive at +0.0013%, mirroring the low positive funding observed across major assets such as BTC, SOL, and SUI. Despite the price retracement, HYPE's open interest (OI) stands at a substantial 1.24B, positioning it as the second-largest OI on the platform after BTC. The low positive funding rate, even with a price dip, suggests that long positions are still marginally paying shorts, indicating a lack of strong directional conviction from either side, despite the observed price weakness. The platform's total perp volume reached 2.22B, with HyperEVM's Total Value Locked (TVL) at 1.21B, underscoring significant activity within the broader Hyperliquid ecosystem.",
-    "risks": [
-      "The 2.05% price decline for HYPE indicates current selling pressure in the market for the asset.",
-      "A Fear & Greed Index of 34, signaling 'Fear,' suggests a prevailing negative market sentiment that could exert continued downward pressure on HYPE and broader crypto assets.",
-      "The consistently low positive funding rate (+0.0013%) for HYPE, even amidst a price decline, implies minimal bullish conviction to sustain or reverse negative price action."
-    ],
-    "opportunities": [
-      "HYPE maintains a substantial open interest of 1.24B, indicating significant trader engagement and providing potential liquidity for positioning despite the recent price dip.",
-      "The HyperEVM's Total Value Locked (TVL) at 1.21B points to robust underlying ecosystem activity and potential long-term value accumulation, which could attract strategic capital."
-    ],
-    "news_summary": "The broader market sentiment, as indicated by the Fear & Greed Index, registered at 34 (Fear). This level of caution aligns with the observed 2.05% price decline in HYPE, suggesting that the token's performance is currently influenced by a generally risk-off environment. No specific news events or catalysts were provided beyond this sentiment indicator.",
-    "confidence": "medium",
-    "takeaway": "HYPE experienced a modest price pullback consistent with broader market fear, yet maintained significant open interest and ecosystem TVL. The very low funding rate across assets suggests limited strong directional bias despite recent price action."
   }
 ]
