@@ -1,5 +1,39 @@
 [
   {
+    "date": "2026-12-26",
+    "file": "2026-12-26.md",
+    "headline": "Macro WAIT Regime and Signal Conflicts Dictate Defensive Stance with Selective Short Bias",
+    "market_analysis": "The macro regime sits firmly in a WAIT state (score 0/10) with broad altcoin weakness (21% breadth) and falling market capitalization (-5.4%), creating a hostile environment for aggressive directional exposure. For open positions like BTC, technical phase (MARKDOWN) conflicts directly with money flow (bull divergence) and neutral funding, keeping directional agreement at a meager 1/3 and warranting a conservative hold rather than an add. Across the new setups, signals are heavily conflicted; assets like ETH, SOL, and SUI show a split between bearish technical markdown phases and bullish accumulation money flows where CVD rises while open interest declines. HYPE displays a different conflict, pairing a distribution phase with neutral money flow and elevated, long-crowded funding. This pervasive disagreement between technical structures, positioning, and order flow metrics indicates a lack of high-conviction momentum. Consequently, market participants must prioritize capital preservation over forcing trades in a low-confidence environment.",
+    "sentiment_summary": "The Fear & Greed Index reads 15, indicating extreme fear which historically suggests an opportunistic zone, yet this sentiment directly conflicts with the ongoing price declines and broad market outflows. Crowding analysis notes that SOL is currently crowded short, presenting a vulnerability to short squeezes despite its technical markdown phase. With no Hyperliquid-relevant headlines to drive fundamental shifts, market participants are left relying purely on technical and flow mechanics. This extreme fear sentiment fails to align with the active markdown and distribution phases observed across major assets.",
+    "money_flow_summary": "CVD and OI readings reveal subtle divergences across the board, notably characterized by falling prices accompanied by rising CVD and dropping open interest on ETH, SOL, and SUI. This specific combination indicates quiet accumulation and dip buying while existing longs reduce their leverage exposure rather than outright aggressive distribution. Conversely, HYPE exhibits neutral flow with sideways price action alongside buying CVD and shedding OI, offering no clean edge. These flow reads suggest that while spot buyers are absorbing some weakness, leveraged capital is actively retreating.",
+    "consensus_summary": "There are zero high-conviction coins today, as no tracked asset achieves agreement across all three directional signals of technical phase, money flow, and funding. BTC, ETH, SOL, HYPE, and SUI all register as conflicted with only 1 to 2 out of 3 signals aligned, dictating a policy of sitting out or sizing down significantly.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "hold",
+        "reason": "Technical phase (MARKDOWN) and money flow (bull divergence) conflict, but position size is small with favorable funding and a distant liquidation level, making a hold appropriate rather than a premature close."
+      }
+    ],
+    "new_setups": [],
+    "regime_verdict": "WAIT",
+    "regime_score": 0,
+    "regime_note": "The macro regime score of 0/10 with 40% confidence and broad altcoin weakness dictates maximum risk mitigation and reduced position sizing today. Capital should be preserved until macro breadth improves and signal consensus across assets moves out of conflict.",
+    "risks": [
+      "Broad altcoin breadth at 21% signals pervasive market weakness and elevated drawdown potential for new risk entries.",
+      "Widespread signal conflicts between bearish technical phases and bullish accumulation flows increase the risk of whipsaws.",
+      "Extreme fear sentiment (15 F&G) combined with falling market cap points to persistent outflow pressure."
+    ],
+    "confidence": "medium",
+    "takeaway": "Signal conflicts and a macro WAIT regime argue for capital preservation and patience over forced entries.",
+    "oi_snapshot": {
+      "BTC": 2373650946.400672,
+      "ETH": 1014651696.1359999,
+      "SOL": 289664499.39372,
+      "HYPE": 1306271278.1892002,
+      "SUI": 12891562.347399998
+    }
+  },
+  {
     "date": "2026-12-25",
     "file": "2026-12-25.md",
     "headline": "Broad MARKUP Phase with Strong Buy Flow on SUI and ETH, While HYPE Shows Suspect Short-Squeeze Divergence",
@@ -5778,59 +5812,6 @@
       "SOL": 383912658.6937601,
       "HYPE": 1173459259.2462204,
       "SUI": 25937267.060696002
-    }
-  },
-  {
-    "date": "2026-08-11",
-    "file": "2026-08-11.md",
-    "headline": "Macro 'WAIT' Regime Prevails Amid Conflicted Signals and Spot-Driven Divergences",
-    "market_analysis": "The overall macro regime is 'WAIT', indicating a low-conviction environment with broad alt weakness, suggesting a cautious approach. BTC, currently held short, exhibits a markdown technical phase and favorable funding due to crowded longs, aligning with a bearish bias. However, its money flow is neutral with CVD buying and rising OI, which implies counter-demand or potential short squeeze, creating a conflict for the short position. ETH shows a bearish markdown phase, but its neutral money flow (CVD buying) and uncrowded funding conflict with a clear short setup, resulting in weak signal agreement. HYPE presents a bullish markup technical phase, yet its elevated funding indicates crowded longs, directly conflicting with a long entry by suggesting it's ripe for a fade. SUI's markdown technicals and crowded funding favor a short, but this is significantly undermined by a strong spot-driven money flow (CVD buying, OI decreasing) indicating genuine demand and short covering, creating a high-conviction conflict against a short entry.",
-    "sentiment_summary": "The Fear & Greed Index is at 29, signaling 'Fear,' which is an opportunistic zone (+1) but aligns with the 'risk-off' signal from 36% alt breadth. Despite this general fear, funding-based crowding across tracked coins is notably absent, indicating that while market sentiment is fearful, there isn't extreme speculative positioning to fade in specific assets. This suggests a market driven by underlying caution rather than leverage, and while fear can present opportunities, the lack of crowding doesn't align with fading extreme positioning.",
-    "money_flow_summary": "Most coins (BTC, ETH, HYPE) exhibit 'NEUTRAL' money flow, characterized by modest price changes alongside CVD buying and varying OI. This indicates a lack of clear, strong directional conviction from larger players, with flows potentially driven by small leverage plays or quiet accumulation/distribution rather than sustained demand or supply. In contrast, SUI's 'SPOT DRIVEN' money flow (price and CVD rising, OI flat/down) signifies genuine underlying demand from spot buyers and likely short covering, distinguishing it from leverage-driven moves and indicating real buying pressure.",
-    "consensus_summary": "Today offers no high-conviction setups where all three directional signals (technical phase, money flow, funding) align. Both ETH and HYPE are explicitly categorized as conflicted/low-conviction due to significant signal disagreement, advising caution. BTC has 2/3 signals aligned for its short, but the neutral money flow introduces uncertainty. SUI also has 2/3 agreement for a short, but the strong counter-signal from its spot-driven money flow makes it a low-conviction setup despite the numerical count.",
-    "position_actions": [
-      {
-        "coin": "BTC",
-        "action": "tighten_stop",
-        "reason": "While BTC's markdown technical phase and favorable funding from crowded longs support the existing short position, the 'NEUTRAL' money flow with CVD buying and rising OI introduces a conflict. This indicates potential underlying demand or short covering, which could reverse price action. Tightening the stop is prudent to protect existing gains given this conflicting signal."
-      }
-    ],
-    "new_setups": [
-      {
-        "coin": "ETH",
-        "direction": "SHORT",
-        "conviction": "low",
-        "rationale": "ETH's markdown technical phase supports a short bias, but this is immediately conflicted by neutral money flow showing CVD buying. Additionally, its funding is low and uncrowded, offering no leverage-fade edge. This combination results in only 1/3 signals aligning, rendering it a low-conviction setup."
-      },
-      {
-        "coin": "HYPE",
-        "direction": "LONG",
-        "conviction": "low",
-        "rationale": "HYPE displays a strong bullish markup technical phase, aligning with a long bias. However, its elevated funding rate indicates significant long crowding, which directly conflicts with a long entry as it suggests the potential for a long squeeze or unwind. This strong disagreement from funding reduces conviction for a long (1/3 signal agreement)."
-      },
-      {
-        "coin": "SUI",
-        "direction": "SHORT",
-        "conviction": "low",
-        "rationale": "SUI is in a markdown phase and has elevated funding (crowded longs), which would typically support a short. However, its money flow is 'SPOT DRIVEN' with CVD buying and flat/down OI, signaling real demand and likely short covering. This direct and strong conflict from money flow significantly reduces conviction for a short despite other signals."
-      }
-    ],
-    "regime_verdict": "WAIT",
-    "regime_score": 1,
-    "regime_note": "The macro regime is 'WAIT' (score 1/10), indicating a highly uncertain and low-conviction market environment. This score suggests that aggressive sizing is unwarranted, and a conservative approach with reduced risk exposure or sitting on hands is advisable today due to the lack of clear directional bias.",
-    "risks": [
-      "The 'WAIT' macro regime increases the likelihood of chop and reversals, making follow-through difficult for directional trades.",
-      "Conflicting money flow signals (e.g., CVD buying in bearish setups) can lead to unexpected bounces or short squeezes, undermining technical biases.",
-      "The absence of specific Hyperliquid-relevant headlines limits insights into platform-specific catalysts or sentiment shifts."
-    ],
-    "confidence": "medium",
-    "takeaway": "Proceed with caution in the 'WAIT' regime, prioritize setups with clear signal agreement, and reduce position sizing on conflicted trades.",
-    "oi_snapshot": {
-      "BTC": 2486705257.931868,
-      "ETH": 1600478033.7481601,
-      "SOL": 383481067.4338001,
-      "HYPE": 1187169778.3615005,
-      "SUI": 25577764.132200003
     }
   }
 ]
