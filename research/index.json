@@ -1,5 +1,26 @@
 [
   {
+    "week": "2026-W52",
+    "file": "2026-W52.md",
+    "week_start": "2026-12-20",
+    "week_end": "2026-12-27",
+    "title": "HYPE Exhibits Isolated Resilience Against Extreme Macro Fear Amid Persistent Low Funding",
+    "summary": "Throughout the week, HYPE demonstrated notable price resilience, trading within a range of roughly $64 to $70 despite the broader crypto market being mired in Extreme Fear with the Fear & Greed Index lingering between 10 and 16. Remarkably, HYPE's 8-hour funding rate remained entirely locked at +0.0013% on nearly every single day, contrasting with shifting negative funding rates seen in major assets like BTC, ETH, and SOL toward the end of the week. Open interest remained elevated around $1.23B to $1.33B, frequently rivaling or exceeding top layer-1 assets, while HyperEVM TVL provided a sturdy foundational anchor growing from $2.24B to over $2.33B. However, subdued volume spikes and flat funding across heavy open interest signal that price action was often driven by low-liquidity drift or short-covering rather than aggressive, high-conviction capital inflows.",
+    "market_structure": "Price action evolved through a mixed yet generally resilient pattern, starting with a dip to $65.65 on Dec 20, rallying to $67.06 on Dec 21, pulling back to $64.12 on Dec 22, and subsequently climbing back up to peak near $70.37 by Dec 25 before consolidating around $69.35 by Dec 27. Crucially, the 8-hour funding rate remained locked at +0.0013% nearly every day, creating a persistent divergence where HYPE maintained positive funding even as major assets like BTC, ETH, and SOL flipped into negative funding territory by Dec 26. This dynamic indicates stubborn long positioning in HYPE against a backdrop of broader market short bias. Open interest remained exceptionally heavy throughout the week, holding a tight band between $1.23B and $1.33B, which often matched or outpaced ETH open interest despite extreme macro fear.",
+    "onchain_trends": "HyperEVM TVL demonstrated consistent underlying capital retention, expanding steadily from $2.24B on Dec 20 and Dec 22 to a peak of $2.35B on Dec 25, before settling slightly at $2.33B by Dec 27. Total perpetual volume fluctuated significantly across the week, experiencing a massive surge to $8.17B on Dec 23 during a 2.10% price gain, contrasted by much lighter sessions like $2.15B on Dec 27. Open interest showed relative stagnation in absolute dollar terms, moving marginally from $1.23B up to $1.33B and finishing the week at $1.31B, suggesting that capital was churning rather than aggressively scaling new directional exposure.",
+    "risks": [
+      "Extreme market-wide fear (Fear & Greed Index ranging between 10 and 16 from Dec 20 through Dec 27) creates systemic vulnerability to sudden macro-driven liquidity contractions and contagion.",
+      "Persistent positive funding rates (+0.0013%) during price pullbacks—such as on Dec 22 and Dec 26—signal lingering, vulnerable long leverage that risks a squeeze if downward pressure accelerates.",
+      "Unusually high open interest ($1.30B–$1.33B) relative to flat funding and thin volume days (e.g., $2.15B on Dec 27) exposes the order book to sudden flash moves and liquidation cascades."
+    ],
+    "opportunities": [
+      "HyperEVM TVL providing a robust foundational liquidity floor, holding firm between $2.24B and $2.35B throughout the week to anchor ecosystem utility independently of short-term perp sentiment.",
+      "The maintenance of a modest +0.0013% funding rate during price advances (such as the +3.66% move on Dec 24 and +2.71% move on Dec 25) indicates that rallies are not over-leveraged, leaving room for organic capital to build positions."
+    ],
+    "confidence": "medium",
+    "outlook": "HYPE will likely continue to test the resolve of isolated long positioning as long as broader market sentiment remains anchored in Extreme Fear. Without expanding open interest and higher organic volume participation, price action risks range-bound drift or vulnerability to sharp liquidations if macro contagion intensifies."
+  },
+  {
     "week": "2026-W51",
     "file": "2026-W51.md",
     "week_start": "2026-12-13",
