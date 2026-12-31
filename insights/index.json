@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-31",
+    "file": "2026-12-31.md",
+    "headline": "Bullish Technical Structures Face Mixed Money Flows and Elevated Funding Across Assets",
+    "market_analysis": "The market presents a persistent divergence between macro technical markup phases and underlying cross-asset mechanics. BTC sits in a conflicted state with 1/3 signal agreement, showing neutral money flows and elevated funding (11% APR) despite clean trend structure. SUI similarly displays a 1/3 agreement profile with neutral money flow against a lower 7.1% APR funding rate. ETH shows a leveraged sell flow profile where shorts are adding into a falling price, creating a potential squeeze setup despite conflicting funding. SOL and HYPE demonstrate stronger internal alignment with 2/3 directional agreement, underpinned by active buying in CVD. However, the universal presence of elevated funding rates at 11% across most tracked assets warns of emerging long crowding that undermines pure continuation narratives.",
+    "sentiment_summary": "The Fear & Greed Index reads 19, marking extreme fear, which sharply contrasts with the ongoing altcoin breadth of 78% and active markup technical phases. Funding-based crowding shows no extreme crowding on an absolute level, yet specific altcoin funding rates sit at an elevated 11% APR. This sets up a classic contrarian tension where macro sentiment is deeply fearful while spot and structural price action continue to grind upward. The lack of recent headlines leaves technical and flow data as the primary drivers for positioning.",
+    "money_flow_summary": "HYPE leads the complex with strong bull flows characterized by positive price action (+2.22%), rising CVD buying, and expanding open interest, indicating real demand. SOL exhibits a bull divergence where price dipped (-0.52%) while CVD showed net buying and OI remained flat, suggesting quiet accumulation. ETH prints a leveraged sell flow via declining price and rising open interest alongside falling CVD. BTC and SUI show neutral flows with mixed CVD and OI readings, lacking a definitive directional edge from positioning metrics.",
+    "consensus_summary": "No asset achieves full 3/3 high-conviction agreement today, with BTC and SUI registering as low-conviction with only 1/3 signal alignment. SOL and HYPE reach 2/3 agreement via supportive markup phases and buying flows, though all face headwinds from elevated funding rates. Sized-down exposure or careful monitoring is required given the lack of pristine multi-signal alignment.",
+    "position_actions": [
+      {
+        "coin": "BTC",
+        "action": "trim",
+        "reason": "BTC exhibits low directional agreement at 1/3 signals, with neutral money flows and elevated 11% funding acting as a drag. While the markup phase and technical structure remain intact, the lack of flow confirmation and crowding argue for reducing size."
+      }
+    ],
+    "new_setups": [
+      {
+        "coin": "HYPE",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "Displays 2/3 signal agreement with a strong bull money flow profile combining positive price action, rising CVD, and expanding OI. Funding is elevated at 11% APR, keeping conviction at medium despite the clean 5.31 R:R structure."
+      },
+      {
+        "coin": "SOL",
+        "direction": "LONG",
+        "conviction": "medium",
+        "rationale": "Features 2/3 signal agreement supported by a bull divergence in money flow where buyers dominate CVD despite a slight price dip. Offers an attractive 3.89 R:R, though dampened by 11% APR funding."
+      }
+    ],
+    "regime_verdict": "BULL",
+    "regime_score": 4,
+    "regime_note": "The macro regime is rated BULL with a score of 4/10 and 60% confidence, supported by a healthy 78% alt breadth and low baseline BTC funding. Risk appetite remains functional, but sizing should remain restrained given the mixed money flows and elevated asset-specific funding.",
+    "risks": [
+      "Extreme fear sentiment (19 F&G) creating sudden macro volatility shocks against ongoing technical markups.",
+      "Universal 11% APR funding rates across major assets increasing the risk of long liquidation cascades.",
+      "Divergent money flows in core assets like ETH (leveraged sell) and BTC (neutral) threatening trend continuity."
+    ],
+    "confidence": "medium",
+    "takeaway": "Technical markup phases remain active, but mixed money flows and elevated funding warrant defensive sizing and strict risk management.",
+    "oi_snapshot": {
+      "BTC": 2749686982.5667,
+      "ETH": 1098338750.1928797,
+      "SOL": 289299686.11872005,
+      "HYPE": 1270505280.3715005,
+      "SUI": 13152730.243320001
+    }
+  },
+  {
     "date": "2026-12-30",
     "file": "2026-12-30.md",
     "headline": "SUI Outperforms With Full Multi-Signal Alignment While Open BTC Long Faces Elevated Funding Drag",
@@ -5764,60 +5811,6 @@
       "SOL": 385930862.82240003,
       "HYPE": 1333259970.1029599,
       "SUI": 24945512.1825
-    }
-  },
-  {
-    "date": "2026-08-16",
-    "file": "2026-08-16.md",
-    "headline": "Cautious Bearish Bias Prevails Amidst Conflicted Alt Signals; BTC Short Maintains Edge",
-    "market_analysis": "The macro regime signals 'WAIT' (score 1/10), indicating high uncertainty and a necessity for extreme caution in trading decisions today. For BTC, the existing short position is well-supported by a DISTRIBUTION technical phase and elevated long funding, both of which agree with a bearish outlook. While money flow is neutral, it does not conflict, implying the short remains stable. ETH presents a strong MARKDOWN technical phase, further reinforced by elevated funding rates that suggest long crowding, leading to a medium-conviction short bias despite neutral money flow. In contrast, SOL and SUI, while technically bearish with DISTRIBUTION and MARKDOWN phases respectively, exhibit neutral money flow and uncrowded funding. This lack of corroboration creates a clear conflict, reducing their conviction to low as the technical signals are not supported by underlying order flow or leverage dynamics. HYPE stands out with a robust MARKUP phase and strong bullish money flow, yet it faces a significant conflict from elevated long funding, which signals potential crowding and risk for long positions, tempering the otherwise strong bullish signals.",
-    "sentiment_summary": "The Fear & Greed Index at 34 (Fear) aligns with the prevailing cautious macro regime and the bearish technical biases observed in several altcoins. The absence of specific Hyperliquid-relevant headlines means market action is likely driven by internal dynamics rather than external news catalysts. Critically, the lack of widespread funding-based crowding across tracked coins, both long and short, indicates that while fear is present, it's not currently translating into extreme leveraged positioning, which could dampen the intensity of potential squeezes. This overall sentiment profile generally supports a risk-off stance, aligning with the bearish price action for most setups, though HYPE's bullish technicals present a divergence from this broader sentiment.",
-    "money_flow_summary": "Money flow analysis highlights a pervasive lack of strong conviction across most coins today. BTC, ETH, SOL, and SUI all display 'NEUTRAL' money flow reads, indicating that their recent price movements are not being strongly confirmed by aggressive buying or selling pressure from either spot or leveraged futures. For BTC, this means the distribution phase is not actively accompanied by heavy selling. HYPE, however, is a notable exception with 'STRONG BULL' money flow, characterized by rising price alongside net buying via CVD and expanding Open Interest. This suggests genuine demand entering the market, differentiating it from purely leverage-driven price action and indicating potential for continuation.",
-    "consensus_summary": "Today's analysis reveals no high-conviction setups where all three directional signals (technical phase, money flow, funding) are in agreement. This points to a market environment characterized by conflicting or inconclusive signals, requiring a more selective and cautious approach. SOL and SUI are specifically identified as low-conviction due to significant signal disagreement, primarily between their bearish technicals and neutral money flow/funding. BTC, ETH, and HYPE each show 2/3 signal agreement, qualifying them as medium-conviction opportunities, albeit with distinct risk factors.",
-    "position_actions": [
-      {
-        "coin": "BTC",
-        "action": "hold",
-        "reason": "The BTC short is currently profitable and benefits from a favorable funding tailwind. The DISTRIBUTION technical phase and elevated long funding both support the short position, providing 2/3 signal agreement. While money flow is neutral, it does not conflict, suggesting stability for the current trade."
-      }
-    ],
-    "new_setups": [
-      {
-        "coin": "ETH",
-        "direction": "SHORT",
-        "conviction": "medium",
-        "rationale": "ETH's MARKDOWN phase is strongly supported by elevated funding rates, suggesting long crowding. While money flow is neutral, the alignment of bearish technicals and funding provides a medium-conviction short opportunity."
-      },
-      {
-        "coin": "SOL",
-        "direction": "SHORT",
-        "conviction": "low",
-        "rationale": "Despite a DISTRIBUTION technical phase, SOL's money flow is neutral and funding is uncrowded. This lack of corroboration from other signals makes it a low-conviction short setup."
-      },
-      {
-        "coin": "HYPE",
-        "direction": "LONG",
-        "conviction": "medium",
-        "rationale": "HYPE shows strong MARKUP technicals and robust STRONG BULL money flow, indicating genuine demand. However, elevated long funding presents a notable conflict, capping conviction to medium due to potential deleveraging risks."
-      },
-      {
-        "coin": "SUI",
-        "direction": "SHORT",
-        "conviction": "low",
-        "rationale": "SUI's MARKDOWN phase is not reinforced by its neutral money flow or uncrowded funding. This lack of signal agreement results in a low-conviction short setup."
-      }
-    ],
-    "regime_verdict": "WAIT",
-    "regime_score": 1,
-    "regime_note": "The macro regime score of 'WAIT' (1/10) signals high uncertainty and a need for extreme caution",
-    "risks": [],
-    "confidence": null,
-    "oi_snapshot": {
-      "BTC": 2802185109.0379996,
-      "ETH": 1665644681.5679996,
-      "SOL": 382855865.49832,
-      "HYPE": 1263622358.116097,
-      "SUI": 25681493.09316
     }
   }
 ]
